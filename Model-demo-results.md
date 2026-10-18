@@ -1,3 +1,3 @@
-# Quantitative model demo results
+# Example execution records
 
-The complete results index is now part of the [wiki front page](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results). Follow that page for all 41 quantitative model tutorials, execution outcomes, charts and downloadable evidence.
+Start with the [wiki home](https://github.com/nmltd/algoquant-examples/wiki/Home) for tutorials first, followed by quantitative model references. The complete measured run inventory is retained under [Execution records](https://github.com/nmltd/algoquant-examples/wiki/Execution-records).

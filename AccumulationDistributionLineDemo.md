@@ -1,5 +1,8 @@
 # AccumulationDistributionLineDemo
 
+<!-- LEGACY_TUTORIAL_NOTE -->
+This is an earlier **AlgoQuant usage tutorial** record. Its numerical results are irrelevant to the teaching purpose. See the [maintained tutorial](https://github.com/nmltd/algoquant-examples/wiki/Model-AccumulationDistributionLineDemo) and the [learning directory](https://github.com/nmltd/algoquant-examples/wiki/Tutorials).
+
 **Synthetic-data demonstration.** [Source](https://github.com/nmltd/algoquant-examples/blob/b55a1e37dee29fdd1d71854434a288b72a8664b8/src/main/java/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.java) · [Verified execution](https://github.com/nmltd/algoquant-examples/actions/runs/38997285630) · [[Data-and-methodology]] · [[Reproduce-the-results]]
 
 ## What this example does
