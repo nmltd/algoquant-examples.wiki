@@ -1,6 +1,6 @@
 # Elliott2005StrategyDemo1 — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo1.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo1.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo1.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo1.html)
 
 ## What this example teaches
 
@@ -42,12 +42,12 @@ reproduces the paper’s estimator.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
-| Elapsed seconds | 8.98 |
+| Elapsed seconds | 7.43 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
@@ -67,129 +67,133 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 ## Observed output
 
 ```text
-09:06:56,049 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:06:56,049 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:06:56,050 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:06:56,079 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@6adca536 - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:06:56,533 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:06:56,534 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:06:56,546 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:06:56,556 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:06:56,614 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:06:56,616 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.06.56" to the LOCAL scope
-09:06:56,616 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:06:56,620 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:06:56,629 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@357246de - Will use zip compression
-09:06:56,630 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@357246de - Large window sizes are not allowed.
-09:06:56,630 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@357246de - MaxIndex reduced to 21
-09:06:56,634 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:06:56,635 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.06.56.log
-09:06:56,635 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.06.56.log]
-09:06:56,637 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:06:56,637 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:06:56,638 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:06:56,638 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:06:56,639 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@28f67ac7 - Registering current configuration as safe fallback point
 
-09:06:56.833 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
-09:06:56.837 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
-09:06:56.837 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo1/work/config/config.default.xml
-09:06:57.155 [main] INFO  t.n.algoquant.util.config.AQConfig,148 - 09:06:56,049 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:06:56,049 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:06:56,050 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
+09:12:29.507 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
+09:12:29.510 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
+09:12:29.510 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo1/work/config/config.default.xml
+
+
+09:12:29.713 [main] INFO  t.n.algoquant.util.config.AQConfig,95 - current directory: /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo1/work
+09:12:29.713 [main] INFO  t.n.algoquant.util.config.AQConfig,169 - current config:
+09:12:29.720 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - nm.license: /home/runner/work/algoquant-examples/algoquant-examples/license/nm.lic
+09:12:29.722 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_FOLDER: ./test-data
+09:12:29.723 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_GAINCAPITAL: ${DATA_FOLDER}/processed/gaincapital/extracted-from-raw-arrange-by-dates
+09:12:29.723 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_BLOOMBERG: ${DATA_FOLDER}/processed/bloomberg
+09:12:29.723 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_YAHOO: ${DATA_FOLDER}/yahoo
+09:12:29.723 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_SGX: ${DATA_FOLDER}/raw/sgx
+09:12:29.723 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_HOLIDAYS: ./log/holidays
+09:12:29.724 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_COMPUSTAT_HK: ${DATA_FOLDER}/[database configuration redacted]/hk
+09:12:29.724 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_OUTPUT_FOLDER: ./log/
+09:12:29.724 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_WIDTH: 800
+09:12:29.725 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_HEIGHT: 600
+09:12:31.835 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:31.836 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for XOM from the Internet from 2005-01-01T00:00 to 2011-09-01T16:00
+09:12:31.993 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/XOM.csv.zip
+09:12:32.021 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/XOM.csv.zip
+09:12:32.024 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:32.024 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for CVX from the Internet from 2005-01-01T00:00 to 2011-09-01T16:00
+09:12:32.189 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/CVX.csv.zip
+09:12:32.210 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/CVX.csv.zip
+09:12:32.218 [main] INFO  t.n.a.d.m.e.Elliott2005StrategyDemo1,137 - Elliott2005Strategy: trading XOM @ NEW_YORK vs. CVX @ NEW_YORK; calibration window = 50
+09:12:32.998 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2005-03-15T16:00: beta = [1.000000, -1.000000] , mu = 6.9861135397028296, xt = 3.9009366862193877, zt = 3.8992671966552734
+09:12:33.012 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2005-03-16T16:00: beta = [1.000000, -1.000000] , mu = 4.1847284694088644, xt = 3.678453823590226, zt = 3.6760711669921875
 ... excerpt shortened; complete stdout is in the release archive ...
-98	2009-05-29T16:00	BUY	XOM	1.0	36.803890228271484
+98	2009-05-29T16:00	BUY	XOM	1.0	36.80390167236328
 99	2009-08-31T16:00	BUY	CVX	1.0	35.548095703125
 100	2009-08-31T16:00	SELL	XOM	1.0	36.92190933227539
-101	2009-09-01T16:00	SELL	CVX	1.0	34.80602264404297
+101	2009-09-01T16:00	SELL	CVX	1.0	34.806026458740234
 102	2009-09-01T16:00	BUY	XOM	1.0	36.526798248291016
 103	2009-09-15T16:00	BUY	CVX	1.0	36.407066345214844
-104	2009-09-15T16:00	SELL	XOM	1.0	37.10344314575195
+104	2009-09-15T16:00	SELL	XOM	1.0	37.103450775146484
 105	2009-09-24T16:00	SELL	CVX	1.0	35.93946075439453
-106	2009-09-24T16:00	BUY	XOM	1.0	36.804447174072266
-107	2009-10-08T16:00	SELL	CVX	1.0	36.3155632019043
-108	2009-10-08T16:00	BUY	XOM	1.0	36.86852264404297
-109	2009-10-22T16:00	BUY	CVX	1.0	39.283836364746094
-110	2009-10-22T16:00	SELL	XOM	1.0	39.7464485168457
-111	2009-10-30T16:00	SELL	CVX	1.0	38.90263366699219
-112	2009-10-30T16:00	BUY	XOM	1.0	38.2674446105957
-113	2009-11-19T16:00	BUY	CVX	2.0	39.655235290527344
+106	2009-09-24T16:00	BUY	XOM	1.0	36.804439544677734
+107	2009-10-08T16:00	SELL	CVX	1.0	36.31557083129883
+108	2009-10-08T16:00	BUY	XOM	1.0	36.868507385253906
+109	2009-10-22T16:00	BUY	CVX	1.0	39.28384780883789
+110	2009-10-22T16:00	SELL	XOM	1.0	39.74645233154297
+111	2009-10-30T16:00	SELL	CVX	1.0	38.902645111083984
+112	2009-10-30T16:00	BUY	XOM	1.0	38.26744079589844
+113	2009-11-19T16:00	BUY	CVX	2.0	39.655216217041016
 114	2009-11-19T16:00	SELL	XOM	2.0	40.0905647277832
-115	2009-11-27T16:00	SELL	CVX	1.0	40.08082962036133
-116	2009-11-27T16:00	BUY	XOM	1.0	40.20872116088867
-117	2009-11-30T16:00	BUY	CVX	1.0	40.0141487121582
-118	2009-11-30T16:00	SELL	XOM	1.0	40.31613540649414
-119	2009-12-04T16:00	SELL	CVX	2.0	40.029537200927734
-120	2009-12-04T16:00	BUY	XOM	2.0	39.8757438659668
-121	2009-12-15T16:00	BUY	CVX	1.0	39.670631408691406
-122	2009-12-15T16:00	SELL	XOM	1.0	37.147544860839844
-123	2009-12-16T16:00	SELL	CVX	1.0	39.937252044677734
-124	2009-12-16T16:00	BUY	XOM	1.0	36.75014877319336
-125	2009-12-17T16:00	BUY	CVX	2.0	39.368099212646484
+115	2009-11-27T16:00	SELL	CVX	1.0	40.08079528808594
+116	2009-11-27T16:00	BUY	XOM	1.0	40.20872497558594
+117	2009-11-30T16:00	BUY	CVX	1.0	40.01416015625
+118	2009-11-30T16:00	SELL	XOM	1.0	40.316123962402344
+119	2009-12-04T16:00	SELL	CVX	2.0	40.02952194213867
+120	2009-12-04T16:00	BUY	XOM	2.0	39.87574768066406
+121	2009-12-15T16:00	BUY	CVX	1.0	39.670616149902344
+122	2009-12-15T16:00	SELL	XOM	1.0	37.147552490234375
+123	2009-12-16T16:00	SELL	CVX	1.0	39.93723678588867
+124	2009-12-16T16:00	BUY	XOM	1.0	36.75014114379883
+125	2009-12-17T16:00	BUY	CVX	2.0	39.36810302734375
 126	2009-12-17T16:00	SELL	XOM	2.0	36.63735580444336
-127	2009-12-29T16:00	SELL	CVX	1.0	39.58858108520508
-128	2009-12-29T16:00	BUY	XOM	1.0	36.970314025878906
+127	2009-12-29T16:00	SELL	CVX	1.0	39.588565826416016
+128	2009-12-29T16:00	BUY	XOM	1.0	36.97034454345703
 129	2009-12-30T16:00	BUY	CVX	1.0	39.814186096191406
-130	2009-12-30T16:00	SELL	XOM	1.0	36.9327278137207
-131	2010-01-07T16:00	SELL	CVX	1.0	40.67559051513672
-132	2010-01-07T16:00	BUY	XOM	1.0	37.48589324951172
-133	2010-01-14T16:00	BUY	CVX	1.0	40.788394927978516
-134	2010-01-14T16:00	SELL	XOM	1.0	37.42144775390625
-135	2010-01-26T16:00	SELL	CVX	1.0	38.019588470458984
-136	2010-01-26T16:00	BUY	XOM	1.0	35.40214538574219
-137	2010-02-05T16:00	BUY	CVX	1.0	36.49676513671875
-138	2010-02-05T16:00	SELL	XOM	1.0	34.80065155029297
-139	2010-02-17T16:00	SELL	CVX	1.0	37.705360412597656
+130	2009-12-30T16:00	SELL	XOM	1.0	36.932735443115234
+131	2010-01-07T16:00	SELL	CVX	1.0	40.67558670043945
+132	2010-01-07T16:00	BUY	XOM	1.0	37.48588943481445
+133	2010-01-14T16:00	BUY	CVX	1.0	40.78839111328125
+134	2010-01-14T16:00	SELL	XOM	1.0	37.42146682739258
+135	2010-01-26T16:00	SELL	CVX	1.0	38.019596099853516
+136	2010-01-26T16:00	BUY	XOM	1.0	35.402137756347656
+137	2010-02-05T16:00	BUY	CVX	1.0	36.49675750732422
+138	2010-02-05T16:00	SELL	XOM	1.0	34.800662994384766
+139	2010-02-17T16:00	SELL	CVX	1.0	37.70534896850586
 140	2010-02-17T16:00	BUY	XOM	1.0	35.5466194152832
 141	2010-04-09T16:00	SELL	CVX	1.0	41.15286636352539
-142	2010-04-09T16:00	BUY	XOM	1.0	37.16826629638672
-143	2010-04-22T16:00	BUY	CVX	2.0	42.03287124633789
-144	2010-04-22T16:00	SELL	XOM	2.0	37.06015396118164
-145	2010-04-28T16:00	SELL	CVX	1.0	41.7326545715332
+142	2010-04-09T16:00	BUY	XOM	1.0	37.168270111083984
+143	2010-04-22T16:00	BUY	CVX	2.0	42.03287887573242
+144	2010-04-22T16:00	SELL	XOM	2.0	37.06016540527344
+145	2010-04-28T16:00	SELL	CVX	1.0	41.73264694213867
 146	2010-04-28T16:00	BUY	XOM	1.0	37.40070724487305
-147	2010-05-03T16:00	SELL	CVX	1.0	42.87665939331055
-148	2010-05-03T16:00	BUY	XOM	1.0	36.67095184326172
-149	2010-05-13T16:00	BUY	CVX	1.0	40.85264587402344
-150	2010-05-13T16:00	SELL	XOM	1.0	35.23291015625
-151	2010-11-09T16:00	BUY	CVX	1.0	44.06669616699219
-152	2010-11-09T16:00	SELL	XOM	1.0	38.957176208496094
-153	2010-11-10T16:00	SELL	CVX	1.0	44.915748596191406
-154	2010-11-10T16:00	BUY	XOM	1.0	39.23297882080078
-155	2010-11-19T16:00	SELL	CVX	1.0	44.645896911621094
-156	2010-11-19T16:00	BUY	XOM	1.0	38.90755081176758
-157	2010-12-02T16:00	BUY	CVX	1.0	44.94374465942383
-158	2010-12-02T16:00	SELL	XOM	1.0	39.426021575927734
-159	2011-03-17T16:00	SELL	CVX	1.0	54.78828430175781
-160	2011-03-17T16:00	BUY	XOM	1.0	45.001094818115234
-161	2011-04-12T16:00	BUY	CVX	1.0	55.8278694152832
-162	2011-04-12T16:00	SELL	XOM	1.0	46.121150970458984
-163	2011-07-07T16:00	SELL	CVX	1.0	57.56102752685547
-164	2011-07-07T16:00	BUY	XOM	1.0	45.92547607421875
-165	2011-07-08T16:00	BUY	CVX	1.0	57.18302536010742
-166	2011-07-08T16:00	SELL	XOM	1.0	45.95893478393555
-167	2011-08-01T16:00	SELL	CVX	1.0	56.9075813293457
-168	2011-08-01T16:00	BUY	XOM	1.0	44.38644027709961
-169	2011-08-02T16:00	BUY	CVX	2.0	55.86537551879883
-170	2011-08-02T16:00	SELL	XOM	2.0	43.405029296875
-171	2011-08-03T16:00	SELL	CVX	1.0	55.49273681640625
-172	2011-08-03T16:00	BUY	XOM	1.0	43.33814239501953
-09:07:02.016 [main] INFO  t.n.a.d.m.e.Elliott2005StrategyDemo1,178 - performance report:%nPerformance Report:
+147	2010-05-03T16:00	SELL	CVX	1.0	42.876644134521484
+148	2010-05-03T16:00	BUY	XOM	1.0	36.67096710205078
+149	2010-05-13T16:00	BUY	CVX	1.0	40.852630615234375
+150	2010-05-13T16:00	SELL	XOM	1.0	35.232913970947266
+151	2010-11-09T16:00	BUY	CVX	1.0	44.066688537597656
+152	2010-11-09T16:00	SELL	XOM	1.0	38.95720291137695
+153	2010-11-10T16:00	SELL	CVX	1.0	44.9157600402832
+154	2010-11-10T16:00	BUY	XOM	1.0	39.232967376708984
+155	2010-11-19T16:00	SELL	CVX	1.0	44.64590072631836
+156	2010-11-19T16:00	BUY	XOM	1.0	38.90754699707031
+157	2010-12-02T16:00	BUY	CVX	1.0	44.9437255859375
+158	2010-12-02T16:00	SELL	XOM	1.0	39.426025390625
+159	2011-03-17T16:00	SELL	CVX	1.0	54.78826904296875
+160	2011-03-17T16:00	BUY	XOM	1.0	45.00110626220703
+161	2011-04-12T16:00	BUY	CVX	1.0	55.82788848876953
+162	2011-04-12T16:00	SELL	XOM	1.0	46.12114715576172
+163	2011-07-07T16:00	SELL	CVX	1.0	57.56104278564453
+164	2011-07-07T16:00	BUY	XOM	1.0	45.92548370361328
+165	2011-07-08T16:00	BUY	CVX	1.0	57.183021545410156
+166	2011-07-08T16:00	SELL	XOM	1.0	45.958946228027344
+167	2011-08-01T16:00	SELL	CVX	1.0	56.9075927734375
+168	2011-08-01T16:00	BUY	XOM	1.0	44.38644790649414
+169	2011-08-02T16:00	BUY	CVX	2.0	55.8653564453125
+170	2011-08-02T16:00	SELL	XOM	2.0	43.40503692626953
+171	2011-08-03T16:00	SELL	CVX	1.0	55.49276351928711
+172	2011-08-03T16:00	BUY	XOM	1.0	43.33812713623047
+09:12:35.054 [main] INFO  t.n.a.d.m.e.Elliott2005StrategyDemo1,178 - performance report:%nPerformance Report:
 Product	Profit Loss	Information Ratio For Zero Investment	Omega For Periods
-CVX	-11.293952941894531	-0.36540666105647307	-0.7865575643256599
-XOM	4.641994476318359	0.26632602376857034	1.034963708641715
-Total	-6.651958465576172	-0.377742554265227	-0.8015311070763715
+CVX	-11.293968200683594	-0.3654078140242413	-0.7865519401543325
+XOM	4.641933441162109	0.26632718614593787	1.0349791491066394
+Total	-6.652034759521484	-0.37774729764228077	-0.801537352715947
 ```
+
+## Charts from this run
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo1-chart-01.png)
 
 ## Downloadable evidence
 
-[Download Elliott2005StrategyDemo1.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/Elliott2005StrategyDemo1.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Elliott2005StrategyDemo1.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo1.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/charts/chart-01.png` | 178125 |
+| `files/charts/chart-01.png` | 178175 |
 
 ## Interpreting the result
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

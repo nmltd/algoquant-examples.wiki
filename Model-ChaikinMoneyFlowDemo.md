@@ -1,6 +1,6 @@
 # ChaikinMoneyFlowDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/technical/ChaikinMoneyFlowDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/ChaikinMoneyFlowDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/ChaikinMoneyFlowDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/ChaikinMoneyFlowDemo.html)
 
 ## What this example teaches
 
@@ -41,17 +41,17 @@ implemented rule above rather than assuming a textbook divergence interpretation
 
 | Item | Value |
 | --- | --- |
-| Status | blocked-license |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Status | completed |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
-| Exit code | 1 |
-| Elapsed seconds | 1.25 |
+| Exit code | 0 |
+| Elapsed seconds | 1.7 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
-The external license was not accepted for this calculation.
+The original main returned successfully. Read the output and model assumptions before interpreting it.
 
 ## Reproduce the calculation
 
@@ -66,42 +66,22 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 
 ## Observed output
 
-**This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
-
 ```text
-09:07:22,567 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:22,567 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:22,571 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:07:22,638 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@63d4e2ba - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:07:22,767 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:07:22,768 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:07:22,788 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:07:22,809 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:22,942 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:07:22,950 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.07.22" to the LOCAL scope
-09:07:22,950 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:07:22,957 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:07:22,975 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@7bb11784 - Will use zip compression
-09:07:22,984 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@7bb11784 - Large window sizes are not allowed.
-09:07:22,984 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@7bb11784 - MaxIndex reduced to 21
-09:07:22,998 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:23,006 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.07.22.log
-09:07:23,006 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.07.22.log]
-09:07:23,007 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:07:23,007 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:07:23,008 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:07:23,008 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:07:23,013 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@33a10788 - Registering current configuration as safe fallback point
 
-dev.nm.misc.license.LicenseError: license has been loaded already (loaded license from: license file: /home/runner/work/algoquant-examples/algoquant-examples/license/nm.lic)
+Data: deterministic SYNTHETIC prices; charts: false; quick: true
+Simulation checked: 232 NAV observations; 16 executions.
+09:12:52.139 [main] INFO  t.n.a.d.m.t.ChaikinMoneyFlowDemo,139 - Performance Report:
+Product	Profit Loss	Information Ratio For Trades	Omega For Trades
+FCX	-12.4798653597245	-0.3284903246570363	-0.5624502520244204
+Total	-12.4798653597245	-0.3284903246570363	-0.5624502520244204
 ```
 
 ## Downloadable evidence
 
-[Download ChaikinMoneyFlowDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/ChaikinMoneyFlowDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download ChaikinMoneyFlowDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/ChaikinMoneyFlowDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 ## Interpreting the result
 
-Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
+Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

@@ -1,6 +1,6 @@
 # OULogSpreadCRRASignalDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
 
 ## What this example teaches
 
@@ -44,12 +44,12 @@ provenance of the Jurek-named class.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
-| Elapsed seconds | 4.44 |
+| Elapsed seconds | 4.84 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
@@ -184,10 +184,10 @@ gamma = 10000.000000, number of sims = 10000, min Sharpe = 7.209, mean Sharpe = 
 
 ## Downloadable evidence
 
-[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 ## Interpreting the result
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

@@ -1,6 +1,6 @@
 # Elliott2005StrategyDemo2 — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo2.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo2.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo2.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/Elliott2005StrategyDemo2.html)
 
 ## What this example teaches
 
@@ -40,12 +40,12 @@ different statistical model.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
-| Elapsed seconds | 9.89 |
+| Elapsed seconds | 10.19 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
@@ -65,118 +65,124 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 ## Observed output
 
 ```text
-09:07:01,176 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:01,176 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:01,177 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:07:01,207 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@2b80d80f - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:07:01,742 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:07:01,743 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:07:01,760 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:07:01,769 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:01,829 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:07:01,831 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.07.01" to the LOCAL scope
-09:07:01,832 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:07:01,835 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:07:01,844 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@3ab39c39 - Will use zip compression
-09:07:01,844 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@3ab39c39 - Large window sizes are not allowed.
-09:07:01,844 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@3ab39c39 - MaxIndex reduced to 21
-09:07:01,847 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:01,848 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.07.01.log
-09:07:01,848 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.07.01.log]
-09:07:01,849 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:07:01,849 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:07:01,850 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:07:01,850 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:07:01,851 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@2eee9593 - Registering current configuration as safe fallback point
 
-09:07:02.139 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
-09:07:02.143 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
-09:07:02.143 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo2/work/config/config.default.xml
-09:07:02.537 [main] INFO  t.n.algoquant.util.config.AQConfig,148 - 09:07:01,176 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:01,176 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:01,177 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
+09:12:29.529 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
+09:12:29.533 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
+09:12:29.533 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo2/work/config/config.default.xml
+
+
+09:12:29.904 [main] INFO  t.n.algoquant.util.config.AQConfig,95 - current directory: /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/Elliott2005StrategyDemo2/work
+09:12:29.904 [main] INFO  t.n.algoquant.util.config.AQConfig,169 - current config:
+09:12:29.914 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - nm.license: /home/runner/work/algoquant-examples/algoquant-examples/license/nm.lic
+09:12:29.917 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_FOLDER: ./test-data
+09:12:29.918 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_GAINCAPITAL: ${DATA_FOLDER}/processed/gaincapital/extracted-from-raw-arrange-by-dates
+09:12:29.918 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_BLOOMBERG: ${DATA_FOLDER}/processed/bloomberg
+09:12:29.918 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_YAHOO: ${DATA_FOLDER}/yahoo
+09:12:29.919 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_SGX: ${DATA_FOLDER}/raw/sgx
+09:12:29.919 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_HOLIDAYS: ./log/holidays
+09:12:29.919 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_COMPUSTAT_HK: ${DATA_FOLDER}/[database configuration redacted]/hk
+09:12:29.920 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_OUTPUT_FOLDER: ./log/
+09:12:29.920 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_WIDTH: 800
+09:12:29.920 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_HEIGHT: 600
+09:12:31.809 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:31.809 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for XOM from the Internet from 2004-11-01T00:00 to 2011-09-01T16:00
+09:12:32.006 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/XOM.csv.zip
+09:12:32.040 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/XOM.csv.zip
+09:12:32.047 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:32.047 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for CVX from the Internet from 2004-11-01T00:00 to 2011-09-01T16:00
+09:12:32.183 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/CVX.csv.zip
+09:12:32.207 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/CVX.csv.zip
+09:12:32.853 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2005-01-11T16:00: beta = [1.000000, -1.000000] , mu = 1.6959971864714547, xt = 1.771180949846004, zt = 1.7815876007080078
+09:12:32.866 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2005-01-12T16:00: beta = [1.000000, -1.000000] , mu = 1.6430405547699722, xt = 1.6623501902189248, zt = 1.6649646759033203
+09:12:32.870 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2005-01-13T16:00: beta = [1.000000, -1.000000] , mu = 1.7092593228540145, xt = 1.797038241965854, zt = 1.8336124420166016
 ... excerpt shortened; complete stdout is in the release archive ...
-09:07:08.625 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-17T16:00: beta = [1.000000, -1.000000] , mu = -10.088303132057018, xt = -9.377785718565885, zt = -9.385578155517578
-09:07:08.626 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-18T16:00: beta = [1.000000, -1.000000] , mu = -10.25653565152667, xt = -9.916698451546402, zt = -9.966991424560547
-09:07:08.626 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-19T16:00: beta = [1.000000, -1.000000] , mu = -10.283630162683536, xt = -10.136180144362672, zt = -10.183414459228516
-09:07:08.630 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-20T16:00: beta = [1.000000, -1.000000] , mu = -10.250743206677482, xt = -9.857780648291044, zt = -9.905197143554688
-09:07:08.631 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-23T16:00: beta = [1.000000, -1.000000] , mu = -10.230190399474644, xt = -9.721220047592439, zt = -9.759029388427734
-09:07:08.634 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-24T16:00: beta = [1.000000, -1.000000] , mu = -10.213327494419698, xt = -9.854468733254844, zt = -9.899299621582031
-09:07:08.634 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-25T16:00: beta = [1.000000, -1.000000] , mu = -10.22034513414709, xt = -10.011336679855281, zt = -10.054908752441406
-09:07:08.637 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-26T16:00: beta = [1.000000, -1.000000] , mu = -10.152098489007104, xt = -9.831391325964374, zt = -9.874553680419922
-09:07:08.637 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-27T16:00: beta = [1.000000, -1.000000] , mu = -10.031765604297078, xt = -9.60327653146669, zt = -9.659721374511719
-09:07:08.638 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-31T16:00: beta = [1.000000, -1.000000] , mu = -10.065679946933312, xt = -9.963959689532405, zt = -10.10934829711914
-09:07:08.639 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-01T16:00: beta = [1.000000, -1.000000] , mu = -9.935236160673211, xt = -9.469179880857707, zt = -9.605484008789062
-09:07:08.639 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-02T16:00: beta = [1.000000, -1.000000] , mu = -9.83218917162622, xt = -9.160985388352882, zt = -9.25595474243164
-09:07:08.641 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-03T16:00: beta = [1.000000, -1.000000] , mu = -9.828267831301641, xt = -9.176535727412194, zt = -9.274818420410156
-09:07:08.642 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-06T16:00: beta = [1.000000, -1.000000] , mu = -9.710141061699874, xt = -8.972162621628007, zt = -9.058300018310547
-09:07:08.643 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-07T16:00: beta = [1.000000, -1.000000] , mu = -9.750183462714627, xt = -9.0804711554939, zt = -9.106559753417969
-09:07:08.643 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-08T16:00: beta = [1.000000, -1.000000] , mu = -9.597337851104502, xt = -8.90184902479819, zt = -8.941974639892578
-09:07:08.644 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-09T16:00: beta = [1.000000, -1.000000] , mu = -9.690382755974152, xt = -9.328249785880104, zt = -9.399005889892578
-09:07:08.644 [main] INFO  t.n.a.m.m.e.s.Ellio
+09:12:35.046 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-17T16:00: beta = [1.000000, -1.000000] , mu = -10.088301151150903, xt = -9.377785316214247, zt = -9.385578155517578
+09:12:35.047 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-18T16:00: beta = [1.000000, -1.000000] , mu = -10.256534747292603, xt = -9.91669552706556, zt = -9.966991424560547
+09:12:35.048 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-19T16:00: beta = [1.000000, -1.000000] , mu = -10.28362890382893, xt = -10.136168310533996, zt = -10.183406829833984
+09:12:35.048 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-20T16:00: beta = [1.000000, -1.000000] , mu = -10.250742811429205, xt = -9.857768816168766, zt = -9.905189514160156
+09:12:35.052 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-23T16:00: beta = [1.000000, -1.000000] , mu = -10.230186923832065, xt = -9.721187397762648, zt = -9.75899887084961
+09:12:35.053 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-24T16:00: beta = [1.000000, -1.000000] , mu = -10.21332718217695, xt = -9.85447883314939, zt = -9.899314880371094
+09:12:35.054 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-25T16:00: beta = [1.000000, -1.000000] , mu = -10.220348321938337, xt = -10.01134333996259, zt = -10.054916381835938
+09:12:35.054 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-26T16:00: beta = [1.000000, -1.000000] , mu = -10.152093044722161, xt = -9.831399599432357, zt = -9.874568939208984
+09:12:35.058 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-27T16:00: beta = [1.000000, -1.000000] , mu = -10.031760168419497, xt = -9.603252098969271, zt = -9.65970230102539
+09:12:35.059 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-05-31T16:00: beta = [1.000000, -1.000000] , mu = -10.065679230688495, xt = -9.96394936882076, zt = -10.109367370605469
+09:12:35.059 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-01T16:00: beta = [1.000000, -1.000000] , mu = -9.935240730913923, xt = -9.469177811763174, zt = -9.605499267578125
+09:12:35.060 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-02T16:00: beta = [1.000000, -1.000000] , mu = -9.832188269040104, xt = -9.160977908781106, zt = -9.255966186523438
+09:12:35.060 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-03T16:00: beta = [1.000000, -1.000000] , mu = -9.828268318410844, xt = -9.176520261033014, zt = -9.274818420410156
+09:12:35.064 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-06T16:00: beta = [1.000000, -1.000000] , mu = -9.710136638438826, xt = -8.972130274216298, zt = -9.058277130126953
+09:12:35.065 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-07T16:00: beta = [1.000000, -1.000000] , mu = -9.750197706892193, xt = -9.080487936982315, zt = -9.106578826904297
+09:12:35.065 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-08T16:00: beta = [1.000000, -1.000000] , mu = -9.597346408043686, xt = -8.90185387522506, zt = -8.941986083984375
+09:12:35.066 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-09T16:00: beta = [1.000000, -1.000000] , mu = -9.690388599969662, xt = -9.328253435051344, zt = -9.39902114868164
+09:12:35.066 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-10T16:00: beta = [1.000000, -1.000000] , mu = -9.67024644354343, xt = -9.281400135361734, zt = -9.337226867675781
+09:12:35.070 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-13T16:00: beta = [1.000000, -1.000000] , mu = -9.633640144956782, xt = -9.174427682246748, zt = -9.244338989257812
+09:12:35.070 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-14T16:00: beta = [1.000000, -1.000000] , mu = -9.663932717590644, xt = -9.4318586
 ... excerpt shortened ...
-51611328
-09:07:08.667 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-30T16:00: beta = [1.000000, -1.000000] , mu = -9.650855928389097, xt = -9.977201563356637, zt = -10.156932830810547
-09:07:08.668 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-01T16:00: beta = [1.000000, -1.000000] , mu = -9.696567170530246, xt = -10.351814317684958, zt = -10.480667114257812
-09:07:08.668 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-05T16:00: beta = [1.000000, -1.000000] , mu = -10.125458778314762, xt = -11.201644113906607, zt = -11.265514373779297
-09:07:08.672 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-06T16:00: beta = [1.000000, -1.000000] , mu = -10.313128973897543, xt = -11.238838113644688, zt = -11.260612487792969
-09:07:08.673 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-07T16:00: beta = [1.000000, -1.000000] , mu = -7.732379179381759, xt = -11.627367565076538, zt = -11.635540008544922
-09:07:08.673 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-08T16:00: beta = [1.000000, -1.000000] , mu = -10.40083450470529, xt = -11.217558192652572, zt = -11.224079132080078
-09:07:08.674 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-11T16:00: beta = [1.000000, -1.000000] , mu = -9.985590849149723, xt = -10.701395920406233, zt = -10.714836120605469
-09:07:08.678 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-12T16:00: beta = [1.000000, -1.000000] , mu = -10.033157603262232, xt = -10.684989214461979, zt = -10.709575653076172
-09:07:08.678 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-13T16:00: beta = [1.000000, -1.000000] , mu = -10.158970313612945, xt = -10.725314349961137, zt = -10.758583068847656
-09:07:08.679 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-14T16:00: beta = [1.000000, -1.000000] , mu = -10.203931218585254, xt = -10.628343305617273, zt = -10.665599822998047
-09:07:08.680 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-15T16:00: beta = [1.000000, -1.000000] , mu = -10.402695779258293, xt = -11.003519425812334, zt = -11.062671661376953
-09:07:08.680 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-18T16:00: beta = [1.000000, -1.000000] , mu = -10.611188081002819, xt = -11.245574741005257, zt = -11.279438018798828
-09:07:08.684 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-19T16:00: beta = [1.000000, -1.000000] , mu = -10.918780106026302, xt = -11.382764053568923, zt = -11.408004760742188
-09:07:08.685 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-20T16:00: beta = [1.000000, -1.000000] , mu = -10.915013068438665, xt = -11.368957416119306, zt = -11.386798858642578
-09:07:08.685 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-21T16:00: beta = [1.000000, -1.000000] , mu = -11.89828474394312, xt = -11.662921809011083, zt = -11.685951232910156
-09:07:08.686 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-22T16:00: beta = [1.000000, -1.000000] , mu = -10.859292770174457, xt = -11.320656053722423, zt = -11.325977325439453
-09:07:08.686 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-25T16:00: beta = [1.000000, -1.000000] , mu = -10.776296860232716, xt = -11.202324685465054, zt = -11.218639373779297
-09:07:08.687 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-26T16:00: beta = [1.000000, -1.000000] , mu = -10.657390972393175, xt = -11.029419725975357, zt = -11.04397201538086
-09:07:08.688 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-27T16:00: beta = [1.000000, -1.000000] , mu = -10.506217431326238, xt = -10.58100950172841, zt = -10.587390899658203
-09:07:08.688 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-28T16:00: beta = [1.000000, -1.000000] , mu = -10.771904664407417, xt = -11.228700494169567, zt = -11.29498291015625
-09:07:08.689 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-29T16:00: beta = [1.000000, -1.000000] , mu = -11.153020989706832, xt = -11.659307853129812, zt = -11.6807861328125
-09:07:08.689 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-01T16:00: beta = [1.000000, -1.000000] , mu = 4.072085373083438, xt = -12.502606869917877, zt = -12.521129608154297
-09:07:08.690 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-02T16:00: beta = [1.000000, -1.000000] , mu = -23.18583401938232, xt = -12.45996725146776, zt = -12.460323333740234
-09:07:08.691 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-03T16:00: beta = [1.000000, -1.000000] , mu = -12.561955489124157, xt = -12.155491010468202, zt = -12.15460205078125
-09:07:08.692 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-04T16:00: beta = [1.000000, -1.000000] , mu = -10.763557458390272, xt = -11.125547387616875, zt = -11.12125015258789
-09:07:08.692 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-05T16:00: beta = [1.000000, -1.000000] , mu = -10.775626865151889, xt = -10.982134488317756, zt = -10.990596771240234
-09:07:08.693 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-08T16:00: beta = [1.000000, -1.000000] , mu = -10.439139246430132, xt = -9.603823399295033, zt = -9.597789764404297
-09:07:08.693 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-09T16:00: beta = [1.000000, -1.000000] , mu = -10.529391683530289, xt = -10.450703618636746, zt = -10.490306854248047
-09:07:08.694 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-10T16:00: beta = [1.000000, -1.000000] , mu = -10.691936715275569, xt = -10.693730190034334, zt = -10.724563598632812
-09:07:08.695 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-11T16:00: beta = [1.000000, -1.000000] , mu = -10.743246204868333, xt = -10.593551548881994, zt = -10.621997833251953
-09:07:08.695 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-12T16:00: beta = [1.000000, -1.000000] , mu = -10.897625912371426, xt = -11.297853672892161, zt = -11.3529052734375
-09:07:08.696 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-15T16:00: beta = [1.000000, -1.000000] , mu = -11.056889601979234, xt = -11.774474310458634, zt = -11.817188262939453
-09:07:08.696 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-16T16:00: beta = [1.000000, -1.000000] , mu = -11.06667704615587, xt = -11.710369882397227, zt = -11.742176055908203
-09:07:08.697 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-17T16:00: beta = [1.000000, -1.000000] , mu = -11.051945321657724, xt = -11.51467513099771, zt = -11.545940399169922
-09:07:08.697 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-18T16:00: beta = [1.000000, -1.000000] , mu = -10.938144457411598, xt = -10.915882596813624, zt = -10.936416625976562
-09:07:08.698 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-19T16:00: beta = [1.000000, -1.000000] , mu = -11.059703217309671, xt = -11.541427862495006, zt = -11.603500366210938
-09:07:08.699 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-22T16:00: beta = [1.000000, -1.000000] , mu = -11.06051771821836, xt = -11.347045648632777, zt = -11.395687103271484
-09:07:08.699 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-23T16:00: beta = [1.000000, -1.000000] , mu = -11.105658458309065, xt = -11.57948876765357, zt = -11.636066436767578
-09:07:08.700 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-24T16:00: beta = [1.000000, -1.000000] , mu = -11.177842620478193, xt = -11.783023546199054, zt = -11.844955444335938
-09:07:08.701 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-25T16:00: beta = [1.000000, -1.000000] , mu = -11.217117296053855, xt = -11.895147401793748, zt = -11.951156616210938
-09:07:08.701 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-26T16:00: beta = [1.000000, -1.000000] , mu = -11.250422978160854, xt = -11.888905791537749, zt = -11.94729232788086
-09:07:08.702 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-29T16:00: beta = [1.000000, -1.000000] , mu = -11.309863915130872, xt = -12.082402559488429, zt = -12.1453857421875
-09:07:08.705 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-30T16:00: beta = [1.000000, -1.000000] , mu = -11.32262548920943, xt = -12.025016117876367, zt = -12.078178405761719
-09:07:08.706 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-31T16:00: beta = [1.000000, -1.000000] , mu = -11.378935047628207, xt = -12.199409133751349, zt = -12.255985260009766
-09:07:08.867 [main] INFO  t.n.a.d.m.e.Elliott2005StrategyDemo2,203 - Performance Report:
+2039794922
+09:12:35.083 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-06-30T16:00: beta = [1.000000, -1.000000] , mu = -9.650857401446286, xt = -9.977188523594648, zt = -10.156932830810547
+09:12:35.084 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-01T16:00: beta = [1.000000, -1.000000] , mu = -9.696571199775036, xt = -10.351772504308482, zt = -10.48065185546875
+09:12:35.084 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-05T16:00: beta = [1.000000, -1.000000] , mu = -10.125375942400407, xt = -11.201608508889802, zt = -11.265495300292969
+09:12:35.088 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-06T16:00: beta = [1.000000, -1.000000] , mu = -10.31311816748889, xt = -11.238848338213385, zt = -11.260627746582031
+09:12:35.089 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-07T16:00: beta = [1.000000, -1.000000] , mu = -7.732593696755369, xt = -11.627390064521554, zt = -11.635562896728516
+09:12:35.089 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-08T16:00: beta = [1.000000, -1.000000] , mu = -10.400818458802119, xt = -11.217564619988451, zt = -11.22408676147461
+09:12:35.090 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-11T16:00: beta = [1.000000, -1.000000] , mu = -9.985579023448295, xt = -10.701382856867818, zt = -10.714824676513672
+09:12:35.094 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-12T16:00: beta = [1.000000, -1.000000] , mu = -10.03315194638693, xt = -10.684997314942382, zt = -10.709587097167969
+09:12:35.094 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-13T16:00: beta = [1.000000, -1.000000] , mu = -10.158980839452271, xt = -10.725342623528308, zt = -10.758617401123047
+09:12:35.095 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-14T16:00: beta = [1.000000, -1.000000] , mu = -10.203947105163781, xt = -10.62838567182695, zt = -10.6656494140625
+09:12:35.096 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-15T16:00: beta = [1.000000, -1.000000] , mu = -10.40269967578697, xt = -11.003519993495482, zt = -11.062679290771484
+09:12:35.096 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-18T16:00: beta = [1.000000, -1.000000] , mu = -10.611194966747352, xt = -11.2455795297828, zt = -11.279449462890625
+09:12:35.100 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-19T16:00: beta = [1.000000, -1.000000] , mu = -10.91876637158777, xt = -11.38275908546446, zt = -11.408004760742188
+09:12:35.100 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-20T16:00: beta = [1.000000, -1.000000] , mu = -10.915057099353076, xt = -11.368979728786142, zt = -11.386825561523438
+09:12:35.101 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-21T16:00: beta = [1.000000, -1.000000] , mu = -11.89816643306067, xt = -11.662911951348248, zt = -11.685943603515625
+09:12:35.102 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-22T16:00: beta = [1.000000, -1.000000] , mu = -10.85936671491316, xt = -11.320711996620913, zt = -11.326034545898438
+09:12:35.102 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-25T16:00: beta = [1.000000, -1.000000] , mu = -10.776340878133983, xt = -11.202341215274192, zt = -11.21865463256836
+09:12:35.106 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-26T16:00: beta = [1.000000, -1.000000] , mu = -10.657375846422804, xt = -11.029391055674923, zt = -11.043941497802734
+09:12:35.106 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-27T16:00: beta = [1.000000, -1.000000] , mu = -10.506217297223865, xt = -10.580990562264104, zt = -10.587371826171875
+09:12:35.107 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-28T16:00: beta = [1.000000, -1.000000] , mu = -10.771876225185654, xt = -11.228678654575427, zt = -11.294952392578125
+09:12:35.107 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-07-29T16:00: beta = [1.000000, -1.000000] , mu = -11.153035173344886, xt = -11.659328518872137, zt = -11.680805206298828
+09:12:35.111 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-01T16:00: beta = [1.000000, -1.000000] , mu = 4.072726032630269, xt = -12.502628941707691, zt = -12.521148681640625
+09:12:35.112 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-02T16:00: beta = [1.000000, -1.000000] , mu = -23.17855677605471, xt = -12.459955926023252, zt = -12.460311889648438
+09:12:35.113 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-03T16:00: beta = [1.000000, -1.000000] , mu = -12.561870136156177, xt = -12.155490460182078, zt = -12.15460205078125
+09:12:35.116 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-04T16:00: beta = [1.000000, -1.000000] , mu = -10.763557237231502, xt = -11.125543248949787, zt = -11.121246337890625
+09:12:35.117 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-05T16:00: beta = [1.000000, -1.000000] , mu = -10.77563606174128, xt = -10.982157426533131, zt = -10.990619659423828
+09:12:35.117 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-08T16:00: beta = [1.000000, -1.000000] , mu = -10.43915475091483, xt = -9.603842196273833, zt = -9.597808837890625
+09:12:35.118 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-09T16:00: beta = [1.000000, -1.000000] , mu = -10.529401521514373, xt = -10.450735277285927, zt = -10.490337371826172
+09:12:35.118 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-10T16:00: beta = [1.000000, -1.000000] , mu = -10.69193792325682, xt = -10.693712771033969, zt = -10.724544525146484
+09:12:35.122 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-11T16:00: beta = [1.000000, -1.000000] , mu = -10.743253422223972, xt = -10.593559261236203, zt = -10.622005462646484
+09:12:35.123 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-12T16:00: beta = [1.000000, -1.000000] , mu = -10.897632538171669, xt = -11.29785205648463, zt = -11.352901458740234
+09:12:35.123 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-15T16:00: beta = [1.000000, -1.000000] , mu = -11.056894420950762, xt = -11.774463843282513, zt = -11.817176818847656
+09:12:35.124 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-16T16:00: beta = [1.000000, -1.000000] , mu = -11.066685118577269, xt = -11.710378615459197, zt = -11.742183685302734
+09:12:35.124 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-17T16:00: beta = [1.000000, -1.000000] , mu = -11.051944841381468, xt = -11.514646585715749, zt = -11.545909881591797
+09:12:35.128 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-18T16:00: beta = [1.000000, -1.000000] , mu = -10.938148047915538, xt = -10.915875836513543, zt = -10.936408996582031
+09:12:35.128 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-19T16:00: beta = [1.000000, -1.000000] , mu = -11.059710122957743, xt = -11.541438305160344, zt = -11.603507995605469
+09:12:35.129 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-22T16:00: beta = [1.000000, -1.000000] , mu = -11.060517956520567, xt = -11.347021741626142, zt = -11.395660400390625
+09:12:35.130 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-23T16:00: beta = [1.000000, -1.000000] , mu = -11.105660933769553, xt = -11.579486230935156, zt = -11.636062622070312
+09:12:35.130 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-24T16:00: beta = [1.000000, -1.000000] , mu = -11.177845278510308, xt = -11.783021646845178, zt = -11.844951629638672
+09:12:35.134 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-25T16:00: beta = [1.000000, -1.000000] , mu = -11.217120245249959, xt = -11.895149121759998, zt = -11.951156616210938
+09:12:35.134 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-26T16:00: beta = [1.000000, -1.000000] , mu = -11.250428280370816, xt = -11.888918372558475, zt = -11.947303771972656
+09:12:35.135 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-29T16:00: beta = [1.000000, -1.000000] , mu = -11.309866531782289, xt = -12.082405067004876, zt = -12.1453857421875
+09:12:35.135 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-30T16:00: beta = [1.000000, -1.000000] , mu = -11.322631087537653, xt = -12.025041209176381, zt = -12.078201293945312
+09:12:35.136 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2011-08-31T16:00: beta = [1.000000, -1.000000] , mu = -11.378939401161984, xt = -12.199403579621691, zt = -12.255977630615234
+09:12:35.288 [main] INFO  t.n.a.d.m.e.Elliott2005StrategyDemo2,203 - Performance Report:
 Product	Profit Loss	Information Ratio For Zero Investment	Omega For Periods	Execution Count
-CVX	-11.976848602294922	-0.3390042651541654	-0.7391896777194981	91.0
-XOM	6.554965972900391	0.2747741455467904	1.3047933555463085	91.0
-Total	-5.421882629394531	-0.35207515650682136	-0.616153795466526	182.0
+CVX	-11.976821899414062	-0.3390059398093545	-0.7391880296654437	91.0
+XOM	6.554691314697266	0.2747583402766468	1.3046911304210491	91.0
+Total	-5.422130584716797	-0.35210132283435414	-0.616181305812994	182.0
 ```
+
+## Charts from this run
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo2-chart-01.png)
 
 ## Downloadable evidence
 
-[Download Elliott2005StrategyDemo2.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/Elliott2005StrategyDemo2.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Elliott2005StrategyDemo2.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo2.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/charts/chart-01.png` | 185566 |
+| `files/charts/chart-01.png` | 185481 |
 
 ## Interpreting the result
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

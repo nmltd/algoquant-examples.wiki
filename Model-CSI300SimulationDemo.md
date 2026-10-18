@@ -1,6 +1,6 @@
 # CSI300SimulationDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/csi300/CSI300SimulationDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/csi300/CSI300SimulationDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/csi300/CSI300SimulationDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/csi300/CSI300SimulationDemo.html)
 
 ## What this example teaches
 
@@ -32,9 +32,9 @@ underlying optimization theory.
 | Item | Value |
 | --- | --- |
 | Status | timeout |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | -15 |
 | Elapsed seconds | 180.01 |
@@ -59,58 +59,53 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 **This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
 
 ```text
-09:07:58,503 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:58,503 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:58,503 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:07:58,517 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@725bef66 - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:07:58,543 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:07:58,543 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:07:58,549 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:07:58,553 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:58,576 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:07:58,577 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.07.58" to the LOCAL scope
-09:07:58,577 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:07:58,579 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:07:58,584 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aaf7cc2 - Will use zip compression
-09:07:58,584 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aaf7cc2 - Large window sizes are not allowed.
-09:07:58,584 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aaf7cc2 - MaxIndex reduced to 21
-09:07:58,586 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:58,587 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.07.58.log
-09:07:58,587 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.07.58.log]
-09:07:58,588 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:07:58,588 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:07:58,588 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:07:58,588 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:07:58,589 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@6e3c1e69 - Registering current configuration as safe fallback point
 
-09:07:58.637 [main] INFO  t.n.a.d.h.c.ChinaIndexConstituentsHistoryReader,100 - reading constituents from ./test-data/china/constituent_index_300.csv...
-09:07:59.276 [main] INFO  t.n.a.d.m.p.c.CSI300SimulationDemo,451 - simulating buy-and-hold for interval [2010-01-01T00:00,2017-01-01T00:00)...
-09:07:59.277 [main] INFO  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,12 - Running algorithm 'buy-and-hold' (window=P7D, rebalance=P7Y)...
-09:07:59.290 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
-09:07:59.290 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
-09:07:59.291 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/CSI300SimulationDemo/work/config/config.default.xml
-... excerpt shortened; complete stdout is in the release archive ...
-09:08:01.076 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000866.SZ @ SZ
-09:08:01.076 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000866.SZ @ SZ, ignored
-09:08:01.113 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000817.SZ @ SZ
-09:08:01.113 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000817.SZ @ SZ, ignored
-09:08:01.332 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000406.SZ @ SZ
-09:08:01.332 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000406.SZ @ SZ, ignored
-09:08:01.482 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 600002.SH @ SS
-09:08:01.482 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 600002.SH @ SS, ignored
-09:08:01.505 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000956.SZ @ SZ
-09:08:01.505 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000956.SZ @ SZ, ignored
-09:08:01.521 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000763.SZ @ SZ
-09:08:01.521 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000763.SZ @ SZ, ignored
-09:08:01.907 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for T00018.SH @ SS
-09:08:01.907 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for T00018.SH @ SS, ignored
-09:08:02.209 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000618.SZ @ SZ
-09:08:02.209 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000618.SZ @ SZ, ignored
-09:08:03.399 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for ^IRX from the Internet from 2009-12-01T00:00 to 2017-01-01T16:00
-09:08:03.613 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for ^GSPC from the Internet from 2009-11-25T00:00 to 2017-01-15T16:00
-09:08:04.070 [main] INFO  t.n.a.m.s.r.RebalancePortfolio,173 - Calculating weights for rebalancing point at 2010-01-01T00:00
-09:08:04.755 [main] INFO  t.n.a.m.s.r.RebalancePortfolioTechnical,153 - dropped products with no data (1): [000300.SS @ SS]
-09:08:04.775 [main] WARN  t.n.a.m.s.r.RebalancePortfolio,194 - failed to compute new positions: 'beginRow' must be in range [1 0]: 1
+09:14:16.551 [main] INFO  t.n.a.d.h.c.ChinaIndexConstituentsHistoryReader,100 - reading constituents from ./test-data/china/constituent_index_300.csv...
+09:14:17.586 [main] INFO  t.n.a.d.m.p.c.CSI300SimulationDemo,451 - simulating buy-and-hold for interval [2010-01-01T00:00,2017-01-01T00:00)...
+09:14:17.588 [main] INFO  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,12 - Running algorithm 'buy-and-hold' (window=P7D, rebalance=P7Y)...
+09:14:17.600 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
+09:14:17.601 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
+09:14:17.601 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/CSI300SimulationDemo/work/config/config.default.xml
+
+
+09:14:17.728 [main] INFO  t.n.algoquant.util.config.AQConfig,95 - current directory: /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/CSI300SimulationDemo/work
+09:14:17.728 [main] INFO  t.n.algoquant.util.config.AQConfig,169 - current config:
+09:14:17.737 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - nm.license: /home/runner/work/algoquant-examples/algoquant-examples/license/nm.lic
+09:14:17.737 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_FOLDER: ./test-data
+09:14:17.737 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_GAINCAPITAL: ${DATA_FOLDER}/processed/gaincapital/extracted-from-raw-arrange-by-dates
+09:14:17.738 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_BLOOMBERG: ${DATA_FOLDER}/processed/bloomberg
+09:14:17.738 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_YAHOO: ${DATA_FOLDER}/yahoo
+09:14:17.738 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_SGX: ${DATA_FOLDER}/raw/sgx
+09:14:17.738 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_HOLIDAYS: ./log/holidays
+09:14:17.739 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_COMPUSTAT_HK: ${DATA_FOLDER}/[database configuration redacted]/hk
+09:14:17.739 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_OUTPUT_FOLDER: ./log/
+09:14:17.739 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_WIDTH: 800
+09:14:17.739 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_HEIGHT: 600
+09:14:18.543 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:14:18.543 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for 000300.SS from the Internet from 2005-01-01T00:00 to 2017-01-01T15:00
+09:14:18.708 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./test-data/china/20070104-20171027/adjust_prices/000300.SS.csv.zip
+09:14:18.709 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./test-data/china/20070104-20171027/adjust_prices/000300.SS.csv.zip
+09:14:20.102 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000866.SZ @ SZ
+09:14:20.103 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000866.SZ @ SZ, ignored
+09:14:20.158 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000817.SZ @ SZ
+09:14:20.158 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000817.SZ @ SZ, ignored
+09:14:20.529 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000406.SZ @ SZ
+09:14:20.529 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000406.SZ @ SZ, ignored
+09:14:20.762 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 600002.SH @ SS
+09:14:20.762 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 600002.SH @ SS, ignored
+09:14:20.798 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000956.SZ @ SZ
+09:14:20.798 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000956.SZ @ SZ, ignored
+09:14:20.821 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000763.SZ @ SZ
+09:14:20.821 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000763.SZ @ SZ, ignored
+09:14:20.861 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for T00018.SH @ SS
+09:14:20.861 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for T00018.SH @ SS, ignored
+09:14:21.940 [main] WARN  t.n.a.d.h.c.z.s.c.CSI300DataProvider,10 - failed to load data for 000618.SZ @ SZ
+09:14:21.940 [main] WARN  t.n.a.m.p.s.OptimizationAlgorithmComparisonSimulation,298 - failed to load cache for 000618.SZ @ SZ, ignored
+09:14:23.117 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for ^IRX from the Internet from 2009-12-01T00:00 to 2017-01-01T16:00
+09:14:23.330 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for ^GSPC from the Internet from 2009-11-25T00:00 to 2017-01-15T16:00
+09:14:23.675 [main] INFO  t.n.a.m.s.r.RebalancePortfolio,173 - Calculating weights for rebalancing point at 2010-01-01T00:00
+09:14:24.770 [main] INFO  t.n.a.m.s.r.RebalancePortfolioTechnical,153 - dropped products with no data (1): [000300.SS @ SS]
+09:14:24.794 [main] WARN  t.n.a.m.s.r.RebalancePortfolio,194 - failed to compute new positions: 'beginRow' must be in range [1 0]: 1
 java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
 	at dev.nm.misc.ArgumentAssertion.assertRange(meb:207)
 	at dev.nm.algebra.linear.matrix.doubles.matrixtype.dense.DenseMatrix.getColumn(cf:310)
@@ -138,10 +133,10 @@ java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:35)
-09:08:25.342 [main] INFO  t.n.a.m.s.r.RebalancePortfolio,173 - Calculating weights for rebalancing point at 2017-01-01T00:00
-09:08:25.868 [main] INFO  t.n.a.m.s.r.RebalancePortfolioTechnical,153 - dropped products with no data (1): [000300.SS @ SS]
-09:08:25.871 [main] WARN  t.n.a.m.s.r.RebalancePortfolio,194 - failed to compute new positions: 'beginRow' must be in range [1 0]: 1
+	at ModelDemoRunner.main(ModelDemoRunner.java:38)
+09:14:58.006 [main] INFO  t.n.a.m.s.r.RebalancePortfolio,173 - Calculating weights for rebalancing point at 2017-01-01T00:00
+09:14:58.843 [main] INFO  t.n.a.m.s.r.RebalancePortfolioTechnical,153 - dropped products with no data (1): [000300.SS @ SS]
+09:14:58.847 [main] WARN  t.n.a.m.s.r.RebalancePortfolio,194 - failed to compute new positions: 'beginRow' must be in range [1 0]: 1
 java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
 	at dev.nm.misc.ArgumentAssertion.assertRange(meb:207)
 	at dev.nm.algebra.linear.matrix.doubles.matrixtype.dense.DenseMatrix.getColumn(cf:310)
@@ -169,15 +164,22 @@ java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:35)
+	at ModelDemoRunner.main(ModelDemoRunner.java:38)
+```
+
+## Diagnostic and prerequisites
+
+```text
+java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
+java.lang.IllegalArgumentException: 'beginRow' must be in range [1 0]: 1
 ```
 
 ## Downloadable evidence
 
-[Download CSI300SimulationDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/CSI300SimulationDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download CSI300SimulationDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/CSI300SimulationDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 ## Interpreting the result
 
 Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

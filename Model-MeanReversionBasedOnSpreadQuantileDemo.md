@@ -1,6 +1,6 @@
 # MeanReversionBasedOnSpreadQuantileDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/MeanReversionBasedOnSpreadQuantileDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/MeanReversionBasedOnSpreadQuantileDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/elliott2005/MeanReversionBasedOnSpreadQuantileDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/elliott2005/MeanReversionBasedOnSpreadQuantileDemo.html)
 
 ## What this example teaches
 
@@ -39,12 +39,12 @@ assumptions determine the resulting backtest.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
-| Elapsed seconds | 21.56 |
+| Elapsed seconds | 16.12 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
@@ -64,130 +64,133 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 ## Observed output
 
 ```text
-09:07:03,275 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:03,276 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:03,276 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:07:03,307 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@34340fab - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:07:04,123 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:07:04,124 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:07:04,135 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:07:04,142 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:04,184 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:07:04,185 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.07.04" to the LOCAL scope
-09:07:04,185 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:07:04,188 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:07:04,199 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aafb23c - Will use zip compression
-09:07:04,199 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aafb23c - Large window sizes are not allowed.
-09:07:04,199 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@2aafb23c - MaxIndex reduced to 21
-09:07:04,203 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:04,204 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.07.04.log
-09:07:04,204 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.07.04.log]
-09:07:04,205 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:07:04,205 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:07:04,205 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:07:04,205 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:07:04,205 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@2b80d80f - Registering current configuration as safe fallback point
 
-09:07:09.221 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
-09:07:09.224 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
-09:07:09.224 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/MeanReversionBasedOnSpreadQuantileDemo/work/config/config.default.xml
-09:07:09.433 [main] INFO  t.n.algoquant.util.config.AQConfig,148 - 09:07:03,275 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:03,276 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:03,276 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
+09:12:38.722 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config.default.xml
+09:12:38.725 [main] INFO  t.n.algoquant.util.config.AQConfig,194 - looking up configuration file: config/config.default.xml
+09:12:38.725 [main] INFO  t.n.algoquant.util.config.AQConfig,209 - loading config file: file:/home/runner/work/algoquant-examples/algoquant-examples/target/model-results/MeanReversionBasedOnSpreadQuantileDemo/work/config/config.default.xml
+
+
+09:12:38.888 [main] INFO  t.n.algoquant.util.config.AQConfig,95 - current directory: /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/MeanReversionBasedOnSpreadQuantileDemo/work
+09:12:38.889 [main] INFO  t.n.algoquant.util.config.AQConfig,169 - current config:
+09:12:38.911 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - nm.license: /home/runner/work/algoquant-examples/algoquant-examples/license/nm.lic
+09:12:38.911 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_FOLDER: ./test-data
+09:12:38.911 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_GAINCAPITAL: ${DATA_FOLDER}/processed/gaincapital/extracted-from-raw-arrange-by-dates
+09:12:38.911 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_BLOOMBERG: ${DATA_FOLDER}/processed/bloomberg
+09:12:38.912 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_YAHOO: ${DATA_FOLDER}/yahoo
+09:12:38.912 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_SGX: ${DATA_FOLDER}/raw/sgx
+09:12:38.912 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_HOLIDAYS: ./log/holidays
+09:12:38.916 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - DATA_COMPUSTAT_HK: ${DATA_FOLDER}/[database configuration redacted]/hk
+09:12:38.916 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_OUTPUT_FOLDER: ./log/
+09:12:38.916 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_WIDTH: 800
+09:12:38.917 [main] INFO  t.n.algoquant.util.config.AQConfig,11 - PDF_PLOT_HEIGHT: 600
+09:12:40.143 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:40.144 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for XOM from the Internet from 2012-01-01T00:00 to 2014-10-01T16:00
+09:12:40.309 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/XOM.csv.zip
+09:12:40.342 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/XOM.csv.zip
+09:12:40.348 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,237 - failed to load from file, reason: no data read from file; load from web
+09:12:40.348 [main] INFO  t.n.a.d.h.yahoo.YahooEODCacheFactory,196 - reading Yahoo! data for CVX from the Internet from 2012-01-01T00:00 to 2014-10-01T16:00
+09:12:40.475 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,30 - writing csv.zip file ./log/Yahoo/CVX.csv.zip
+09:12:40.491 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/CVX.csv.zip
+09:12:43.692 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2012-05-24T16:00: beta = [1.000000, -0.298163] , mu = 30.960872472495666, xt = 30.465368214399493, zt = 30.581309474104174
+09:12:43.719 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2012-05-25T16:00: beta = [1.000000, -0.314951] , mu = 29.977713985551276, xt = 29.43809168753392, zt = 29.552083383161847
+09:12:43.748 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2012-05-29T16:00: beta = [1.000000, -0.346518] , mu = 28.12047988859729, xt = 27.353929700445583, zt = 27.458729238936094
 ... excerpt shortened; complete stdout is in the release archive ...
-09:07:16.654 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-07-02T16:00: beta = [1.000000, -0.448259] , mu = 27.257893905240085, xt = 26.032949741749942, zt = 26.455605014381945
-09:07:16.655 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-07-03T16:00: beta = [1.000000, -0.460357] , mu = 26.388736646626796, xt = 25.463436442924646, zt = 25.868159800813906
-09:07:16.660 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-07-07T16:00: beta = [1.000000, -0.473060] , mu = 25.47003793322977, xt = 24.74922322145876, zt = 25.114071517383643
-09:07:16.702 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-04T16:00: beta = [1.000000, -0.230287] , mu = 43.63966005471094, xt = 42.335640615490924, zt = 42.78994948979074
-09:07:16.707 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-05T16:00: beta = [1.000000, -0.265338] , mu = 40.954884997213256, xt = 39.00030820375053, zt = 39.455983421028165
-09:07:16.709 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-06T16:00: beta = [1.000000, -0.288025] , mu = 39.24968851409593, xt = 37.546371056840826, zt = 38.1044089328356
-09:07:16.721 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-07T16:00: beta = [1.000000, -0.149459] , mu = 49.66007666892713, xt = 47.673432352304104, zt = 48.06784676443486
-09:07:16.724 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-08T16:00: beta = [1.000000, -0.147738] , mu = 49.883588001437325, xt = 48.17459183063194, zt = 48.888573271804056
-09:07:16.727 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-11T16:00: beta = [1.000000, -0.149571] , mu = 49.71802068688871, xt = 47.99603707004836, zt = 48.567949405867544
-09:07:16.730 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-12T16:00: beta = [1.000000, -0.137744] , mu = 50.619710007247775, xt = 48.72180879455232, zt = 49.37343589619013
-09:07:16.739 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-13T16:00: beta = [1.000000, -0.197507] , mu = 46.11762000372084, xt = 44.39189235714558, zt = 45.150499726802394
-09:07:16.743 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-14T16:00: beta = [1.000000, -0.226156] , mu = 43.96697133468787, xt = 42.24690032702272, zt = 43.05777926453985
-09:07:16.748 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-15T16:00: beta = [1.000000, -0.190588] , mu = 46.65569286820627, xt = 45.03627674842615, zt = 45.6889087498827
-09:07:16.750 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-18T16:00: beta = [1.000000, -0.201570] , mu = 45.820912293442234, xt = 44.32835361616391, zt = 45.129776133588635
-09:07:16.754 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-20T16:00: beta = [1.000000, -0.144816] , mu = 50.08642907225125, xt = 48.68904042987687, zt = 49.44436546265582
-09:07:16.769 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-29T16:00: beta = [1.000000, 0.192108] , mu = 75.79966137681524, xt = 74.72067927897994, zt = 75.34596880386262
-09:07:16.773 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-02T16:00: beta = [1.000000, 0.261569] , mu = 81.0811842561594, xt = 79.06375967736685, zt = 79.86176203840046
-09:07:16.779 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-03T16:00: beta = [1.000000, 0.196609] , mu = 76.14736709491278, xt = 74.3032286257776, zt = 75.29582527764794
-09:07:16.789 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-04T16:00: beta = [1.000000, 0.205360] , mu = 76.7673889913621, xt = 74.45550016436205, zt = 75.38209286786048
-09:07:16.790 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-05T16:00: beta = [1.000000, 0.128691] , mu = 70.93386299030476, xt = 69.0108923903937, zt = 70.13111511850958
-09:07:16.825 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-30T16:00: beta = [1.000000, -0.458945] , mu = 24.52457661937424, xt = 23.892396663637847, zt = 24.193388926081134
-09:07:16.905 [main] INFO  t.n.a.d.m.e.MeanReversionBasedOnSpreadQuantileDemo,179 - Executions: 
+09:12:46.029 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-11T16:00: beta = [1.000000, -0.149566] , mu = 49.718385563177236, xt = 47.99635892793512, zt = 48.56829517883433
+09:12:46.036 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-12T16:00: beta = [1.000000, -0.137747] , mu = 50.619442390342456, xt = 48.721508466995566, zt = 49.37317916349528
+09:12:46.040 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-13T16:00: beta = [1.000000, -0.197505] , mu = 46.11777946335587, xt = 44.39199893800619, zt = 45.15063918562845
+09:12:46.041 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-14T16:00: beta = [1.000000, -0.226152] , mu = 43.967252123911514, xt = 42.247101103434765, zt = 43.058036871827696
+09:12:46.048 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-15T16:00: beta = [1.000000, -0.190587] , mu = 46.65578586380425, xt = 45.03632274224485, zt = 45.68900817192053
+09:12:46.055 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-18T16:00: beta = [1.000000, -0.201563] , mu = 45.821439852424525, xt = 44.3288212288717, zt = 45.130291492383385
+09:12:46.060 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-20T16:00: beta = [1.000000, -0.144814] , mu = 50.08659005175859, xt = 48.68916171054319, zt = 49.44453153995957
+09:12:46.075 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-08-29T16:00: beta = [1.000000, 0.192106] , mu = 75.79951019445639, xt = 74.72051173702879, zt = 75.3458312553501
+09:12:46.085 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-02T16:00: beta = [1.000000, 0.261567] , mu = 81.08103995235022, xt = 79.06358912955702, zt = 79.86163060409328
+09:12:46.086 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-03T16:00: beta = [1.000000, 0.196615] , mu = 76.14775626080356, xt = 74.30355939316699, zt = 75.29617921864707
+09:12:46.088 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-04T16:00: beta = [1.000000, 0.205366] , mu = 76.7678314716818, xt = 74.4559285637645, zt = 75.38253821924562
+09:12:46.093 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-05T16:00: beta = [1.000000, 0.128688] , mu = 70.93362975195869, xt = 69.0106474039234, zt = 70.13090572558875
+09:12:46.129 [main] INFO  t.n.a.m.m.e.s.Elliott2005Strategy,26 - recalibration of strategy @ 2014-09-30T16:00: beta = [1.000000, -0.458948] , mu = 24.52430704771692, xt = 23.89215819279785, zt = 24.193154538326432
+09:12:46.223 [main] INFO  t.n.a.d.m.e.MeanReversionBasedOnSpreadQuantileDemo,179 - Executions: 
 #	Time	Side	Symbol	Quantity	Price
 1	2012-05-29T16:00	BUY	XOM	1.0	46.8350715637207
-2	2012-06-19T16:00	SELL	XOM	1.0	48.29275894165039
-3	2012-06-20T16:00	SELL	XOM	1.0	48.5728759765625
-4	2012-06-21T16:00	BUY	XOM	1.0	46.937957763671875
-5	2012-07-10T16:00	BUY	XOM	1.0	47.50959777832031
-6	2012-07-11T16:00	SELL	XOM	1.0	48.2355842590332
-7	2012-08-02T16:00	BUY	XOM	1.0	49.09306335449219
-8	2012-08-03T16:00	SELL	XOM	1.0	50.047725677490234
-9	2012-10-03T16:00	SELL	XOM	1.0	52.76072311401367
-10	2012-11-09T16:00	BUY	XOM	1.0	50.49148941040039
-11	2012-11-23T16:00	SELL	XOM	1.0	51.5799674987793
-12	2012-11-27T16:00	BUY	XOM	1.0	50.572547912597656
-13	2012-12-24T16:00	BUY	XOM	1.0	50.323604583740234
-14	2013-01-02T16:00	SELL	XOM	1.0	51.359947204589844
-15	2013-02-01T16:00	BUY	XOM	1.0	52.12997055053711
-16	2013-02-19T16:00	SELL	XOM	1.0	52.04349899291992
-17	2013-02-25T16:00	BUY	XOM	1.0	51.099571228027344
-18	2013-02-27T16:00	SELL	XOM	1.0	52.165855407714844
-19	2013-03-07T16:00	BUY	XOM	1.0	51.68804931640625
-20	2013-03-11T16:00	SELL	XOM	1.0	51.950279235839844
-21	2013-03-19T16:00	BUY	XOM	1.0	51.6123161315918
-22	2013-03-22T16:00	SELL	XOM	1.0	52.025997161865234
-23	2013-04-01T16:00	SELL	XOM	1.0	52.88835144042969
-24	2013-04-05T16:00	BUY	XOM	1.0	51.86286544799805
-25	2013-04-08T16:00	BUY	XOM	1.0	51.62397766113281
-26	2013-04-11T16:00	SELL	XOM	1.0	51.98522186279297
-27	2013-04-17T16:00	BUY	XOM	1.0	50.155670166015625
-28	2013-04-23T16:00	SELL	XOM	1.0	52.031829833984375
-29	2013-04-25T16:00	BUY	XOM	1.0	51.31515884399414
-30	2013-05-03T16:00	SELL	XOM	1.0	52.45137023925781
-31	2013-05-07T16:00	SELL	XOM	1.0	53.109779357910156
-32	2013-05-30T16:00	BUY	XOM	1.0	54.0286750793457
-33	2013-06-07T16:00	SELL	XOM	1.0	53.65317153930664
-34	2013-06-11T16:00	BUY	XOM	1.0	53.072349548339844
-35	2013-06-13T16:00	SELL	XOM	1.0	53.58279037475586
-36	2013-06-20T16:00	BUY	XOM	1.0	52.24512481689453
-37	2013-06-27T16:00	SELL	XOM	1.0	52.8259391784668
-38	2013-07-16T16:00	BUY	XOM	1.0	54.73855972290039
-39	2013-08-14T16:00	BUY	XOM	1.0	52.5471305847168
-40	2013-11-06T16:00	BUY	CVX	1.0	70.3741455078125
-41	2013-11-06T16:00	SELL	XOM	2.0	55.069644927978516
-42	2013-11-21T16:00	SELL	CVX	1.0	72.32414245605469
-43	2013-11-21T16:00	BUY	XOM	1.0	56.31865692138672
-44	2014-05-12T16:00	SELL	XOM	1.0	61.649593353271484
-45	2014-05-13T16:00	BUY	XOM	1.0	61.727989196777344
-46	2014-05-29T16:00	SELL	XOM	1.0	61.070655822753906
-47	2014-05-30T16:00	BUY	XOM	1.0	60.62440872192383
-48	2014-06-12T16:00	BUY	XOM	1.0	61.30583953857422
-49	2014-07-03T16:00	SELL	XOM	1.0	61.86668014526367
-50	2014-08-05T16:00	BUY	XOM	1.0	59.219303131103516
-51	2014-08-29T16:00	SELL	XOM	1.0	60.39697265625
-52	2014-09-30T16:00	BUY	XOM	1.0	57.11176681518555
-09:07:16.909 [main] INFO  t.n.a.d.m.e.MeanReversionBasedOnSpreadQuantileDemo,185 - Performance Report:
+2	2012-06-19T16:00	SELL	XOM	1.0	48.29276657104492
+3	2012-06-20T16:00	SELL	XOM	1.0	48.572879791259766
+4	2012-06-21T16:00	BUY	XOM	1.0	46.93795394897461
+5	2012-07-10T16:00	BUY	XOM	1.0	47.509613037109375
+6	2012-07-11T16:00	SELL	XOM	1.0	48.235595703125
+7	2012-08-02T16:00	BUY	XOM	1.0	49.093055725097656
+8	2012-08-03T16:00	SELL	XOM	1.0	50.047733306884766
+9	2012-08-31T16:00	BUY	XOM	1.0	50.2291145324707
+10	2012-09-05T16:00	SELL	XOM	1.0	50.24638748168945
+11	2012-09-14T16:00	SELL	XOM	1.0	53.105926513671875
+12	2012-09-19T16:00	BUY	XOM	1.0	52.11054992675781
+13	2012-10-03T16:00	SELL	XOM	1.0	52.760711669921875
+14	2012-11-09T16:00	BUY	XOM	1.0	50.49151611328125
+15	2012-11-23T16:00	SELL	XOM	1.0	51.579959869384766
+16	2012-11-27T16:00	BUY	XOM	1.0	50.57254409790039
+17	2012-12-24T16:00	BUY	XOM	1.0	50.32360076904297
+18	2013-01-02T16:00	SELL	XOM	1.0	51.35993957519531
+19	2013-02-04T16:00	BUY	XOM	1.0	51.61470031738281
+20	2013-02-19T16:00	SELL	XOM	1.0	52.04351806640625
+21	2013-02-25T16:00	BUY	XOM	1.0	51.099586486816406
+22	2013-02-27T16:00	SELL	XOM	1.0	52.16585159301758
+23	2013-03-07T16:00	BUY	XOM	1.0	51.68806838989258
+24	2013-03-11T16:00	SELL	XOM	1.0	51.95028305053711
+25	2013-03-18T16:00	BUY	XOM	1.0	51.723026275634766
+26	2013-03-22T16:00	SELL	XOM	1.0	52.026004791259766
+27	2013-03-27T16:00	SELL	XOM	1.0	52.777645111083984
+28	2013-04-05T16:00	BUY	XOM	1.0	51.86286544799805
+29	2013-04-08T16:00	BUY	XOM	1.0	51.62397766113281
+30	2013-04-11T16:00	SELL	XOM	1.0	51.9852294921875
+31	2013-04-17T16:00	BUY	XOM	1.0	50.15564727783203
+32	2013-04-23T16:00	SELL	XOM	1.0	52.031837463378906
+33	2013-04-25T16:00	BUY	XOM	1.0	51.31517791748047
+34	2013-05-03T16:00	SELL	XOM	1.0	52.45134735107422
+35	2013-05-07T16:00	SELL	XOM	1.0	53.109764099121094
+36	2013-05-30T16:00	BUY	XOM	1.0	54.028648376464844
+37	2013-06-07T16:00	SELL	XOM	1.0	53.653167724609375
+38	2013-06-11T16:00	BUY	XOM	1.0	53.072349548339844
+39	2013-06-17T16:00	SELL	XOM	1.0	53.68837356567383
+40	2013-06-20T16:00	BUY	XOM	1.0	52.24512481689453
+41	2013-06-26T16:00	SELL	XOM	1.0	52.68513870239258
+42	2013-07-16T16:00	BUY	XOM	1.0	54.73854446411133
+43	2013-08-13T16:00	BUY	XOM	1.0	52.8129768371582
+44	2013-11-06T16:00	BUY	CVX	1.0	70.3741226196289
+45	2013-11-06T16:00	SELL	XOM	2.0	55.069618225097656
+46	2013-11-21T16:00	SELL	CVX	1.0	72.32417297363281
+47	2013-11-21T16:00	BUY	XOM	1.0	56.31865692138672
+48	2014-05-05T16:00	SELL	XOM	1.0	61.64116287231445
+49	2014-05-07T16:00	BUY	XOM	1.0	61.760955810546875
+50	2014-05-12T16:00	SELL	XOM	1.0	61.649593353271484
+51	2014-05-13T16:00	BUY	XOM	1.0	61.72799301147461
+52	2014-06-10T16:00	BUY	XOM	1.0	61.185245513916016
+53	2014-06-11T16:00	SELL	XOM	1.0	61.4807243347168
+54	2014-06-12T16:00	BUY	XOM	1.0	61.30588150024414
+55	2014-07-03T16:00	SELL	XOM	1.0	61.86665725708008
+56	2014-08-06T16:00	BUY	XOM	1.0	59.689697265625
+57	2014-08-29T16:00	SELL	XOM	1.0	60.39698791503906
+58	2014-09-04T16:00	BUY	XOM	1.0	59.7289924621582
+59	2014-09-05T16:00	SELL	XOM	1.0	60.27553176879883
+60	2014-09-30T16:00	BUY	XOM	1.0	57.11176681518555
+09:12:46.224 [main] INFO  t.n.a.d.m.e.MeanReversionBasedOnSpreadQuantileDemo,185 - Performance Report:
 Product	Profit Loss	Information Ratio For Zero Investment	Omega For Periods	Execution Count
-CVX	1.9499969482421875	0.7071067811865476	Infinity	2.0
-XOM	16.885269165039062	64.54236267042542	Infinity	50.0
-Total	19.557907104492188	6.931995093846225	Infinity	52.0
+CVX	1.9500503540039062	0.7071067811865476	Infinity	2.0
+XOM	17.696189880371094	9.810782373657108	Infinity	58.0
+Total	20.36886978149414	17.165154232006056	Infinity	60.0
 ```
+
+## Charts from this run
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-chart-01.png)
 
 ## Downloadable evidence
 
-[Download MeanReversionBasedOnSpreadQuantileDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/MeanReversionBasedOnSpreadQuantileDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download MeanReversionBasedOnSpreadQuantileDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/charts/chart-01.png` | 141120 |
-| `files/log/SP500-constituents.csv` | 21718 |
+| `files/charts/chart-01.png` | 142382 |
 
 ## Interpreting the result
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).

@@ -1,6 +1,6 @@
 # PortfolioOptimComparisons1Demo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
 
 ## What this example teaches
 
@@ -49,12 +49,12 @@ are separate models, not interchangeable solver settings.
 | Item | Value |
 | --- | --- |
 | Status | failed |
-| Run | 39114006111 |
-| UTC publication | 2026-10-18 09:11 UTC |
-| Source commit | 0097e73c040bdaaddac570e2fe694d9836b676ee |
+| Run | 39114360151 |
+| UTC publication | 2026-10-18 09:17 UTC |
+| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |
-| Elapsed seconds | 0.52 |
+| Elapsed seconds | 0.72 |
 | Time limit seconds | 180 |
 | Maximum Java heap | 1200m |
 
@@ -76,34 +76,11 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 **This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
 
 ```text
-09:07:57,985 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
-09:07:57,985 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.groovy]
-09:07:57,985 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml]
-09:07:58,002 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@6e3c1e69 - URL [jar:file:/home/runner/work/algoquant-examples/algoquant-examples/target/lib/algoquant-dist-3.3.0-SNAPSHOT.jar!/logback.xml] is not of type file
-09:07:58,028 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
-09:07:58,029 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
-09:07:58,034 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [STDOUT]
-09:07:58,038 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:58,062 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Using current interpretation time, i.e. now, as time reference.
-09:07:58,063 |-INFO in ch.qos.logback.core.joran.action.TimestampAction - Adding property to the context with key="bySecond" and value="2026.10.18,09.07.58" to the LOCAL scope
-09:07:58,063 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
-09:07:58,065 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [FILE1]
-09:07:58,069 |-INFO in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@1888ff2c - Will use zip compression
-09:07:58,069 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@1888ff2c - Large window sizes are not allowed.
-09:07:58,069 |-WARN in ch.qos.logback.core.rolling.FixedWindowRollingPolicy@1888ff2c - MaxIndex reduced to 21
-09:07:58,071 |-INFO in ch.qos.logback.core.joran.action.NestedComplexPropertyIA - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
-09:07:58,072 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - Active log file name: log/algoquant.2026.10.18,09.07.58.log
-09:07:58,072 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE1] - File property is set to [log/algoquant.2026.10.18,09.07.58.log]
-09:07:58,073 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to DEBUG
-09:07:58,073 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [STDOUT] to Logger[ROOT]
-09:07:58,073 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [FILE1] to Logger[ROOT]
-09:07:58,073 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
-09:07:58,074 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@35851384 - Registering current configuration as safe fallback point
 
-09:07:58.185 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,119 - Markowitz model weights: [0.000000, 0.091766, 0.089007, 0.250419, 0.052848, 0.158530, 0.104201, 0.182553, 0.048576, 0.022100] 
-09:07:58.197 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,129 - BlackLitterman model weights: [0.057903, 0.086740, 0.086342, 0.126650, 0.128685, 0.108934, 0.089547, 0.142704, 0.089683, 0.082813] 
-09:07:58.219 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,139 - Corvalan2005 model weights: [0.118030, 0.102017, 0.067548, 0.120184, 0.089430, 0.097481, 0.103445, 0.118982, 0.094115, 0.088767] 
-09:07:58.240 [main] ERROR t.n.a.m.p.SOCPOptimizationAlgorithm,52 - SOCP failed to compute optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+09:14:15.932 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,119 - Markowitz model weights: [0.000000, 0.091766, 0.089007, 0.250419, 0.052848, 0.158530, 0.104201, 0.182553, 0.048576, 0.022100] 
+09:14:15.948 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,129 - BlackLitterman model weights: [0.057903, 0.086740, 0.086342, 0.126650, 0.128685, 0.108934, 0.089547, 0.142704, 0.089683, 0.082813] 
+09:14:15.982 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,139 - Corvalan2005 model weights: [0.118030, 0.102017, 0.067548, 0.120184, 0.089430, 0.097481, 0.103445, 0.118982, 0.094115, 0.088767] 
+09:14:16.012 [main] ERROR t.n.a.m.p.SOCPOptimizationAlgorithm,52 - SOCP failed to compute optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
 PrimalDualInteriorPointMinimizer1: null
 tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
 PrimalDualInteriorPointMinimizer1: null
@@ -129,7 +106,7 @@ lambda = 20.000000000000000000000000000000
 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:35)
+	at ModelDemoRunner.main(ModelDemoRunner.java:38)
 Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
 PrimalDualInteriorPointMinimizer1: null
 	at tech.nmfin.algoquant.model.portfoliooptimization.socp.SimpleSOCPPortfolio.getOptimalWeights(ae:44)
@@ -137,12 +114,20 @@ PrimalDualInteriorPointMinimizer1: null
 	... 7 more
 ```
 
+## Diagnostic and prerequisites
+
+```text
+DEMO_RUNNER_FAILURE tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+```
+
 ## Downloadable evidence
 
-[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114006111/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 ## Interpreting the result
 
 Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/0097e73c040bdaaddac570e2fe694d9836b676ee/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
