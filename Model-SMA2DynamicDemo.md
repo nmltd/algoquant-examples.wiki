@@ -6,7 +6,7 @@
 **These examples are tutorials that teach how to use AlgoQuant. Their numerical results are incidental and irrelevant to their teaching purpose.** Use them to learn API calls, simulation setup, data flow and reporting. The technical examples use synthetic quick-mode data. Read a result here as an illustration of a library call, not as investment evidence.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/SMA2DynamicDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/SMA2DynamicDemo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/SMA2DynamicDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/SMA2DynamicDemo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Strategy introduction
@@ -53,8 +53,8 @@ trailing windows; that procedure is separate from the crossover formula.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
+| Run | [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151) |
+| UTC publication | 2026-10-18 11:43 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |
@@ -97,21 +97,21 @@ Simulation checked: 65 NAV observations; 1 executions.
 
 Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
 
-Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/SMA2DynamicDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/SMA2DynamicDemo-chart-01.png)
 
 ### CSV performance statistics (panel set 1)
 
 One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
 
-Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/SMA2DynamicDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-chart-02.png)
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/SMA2DynamicDemo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download SMA2DynamicDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download SMA2DynamicDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/SMA2DynamicDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -128,4 +128,4 @@ Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.measures.csv` using 
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

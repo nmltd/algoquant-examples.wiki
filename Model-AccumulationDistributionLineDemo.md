@@ -6,7 +6,7 @@
 **These examples are tutorials that teach how to use AlgoQuant. Their numerical results are incidental and irrelevant to their teaching purpose.** Use them to learn API calls, simulation setup, data flow and reporting. The technical examples use synthetic quick-mode data. Read a result here as an illustration of a library call, not as investment evidence.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Strategy introduction
@@ -55,8 +55,8 @@ positive expected return.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
+| Run | [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151) |
+| UTC publication | 2026-10-18 11:43 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |
@@ -95,13 +95,13 @@ Total	320.3584623213392	1.0189458623959644	20.224689078550735
 
 Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/AccumulationDistributionLineDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/AccumulationDistributionLineDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/AccumulationDistributionLineDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/AccumulationDistributionLineDemo-chart-01.png)
 
 ## Downloadable evidence
 
-[Download AccumulationDistributionLineDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/AccumulationDistributionLineDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download AccumulationDistributionLineDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/AccumulationDistributionLineDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -113,4 +113,4 @@ Derived from `stdout.log` using the precision available in that file. [Download 
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

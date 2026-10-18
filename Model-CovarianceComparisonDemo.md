@@ -6,7 +6,7 @@
 **These examples are tutorials that teach how to use AlgoQuant. Their numerical results are incidental and irrelevant to their teaching purpose.** Use them to learn API calls, simulation setup, data flow and reporting. The technical examples use synthetic quick-mode data. Read a result here as an illustration of a library call, not as investment evidence.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/f497645628296f441e1e254127a7547d15106bbc/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Related papers introduction
@@ -42,17 +42,20 @@ numerical difference.
 
 | Item | Value |
 | --- | --- |
-| Status | failed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
-| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
+| Status | completed |
+| Run | [39122217560](https://github.com/nmltd/algoquant/actions/runs/39122217560) |
+| UTC publication | 2026-10-18 11:43 UTC |
+| Source commit | f497645628296f441e1e254127a7547d15106bbc |
 | Data mode | original main defaults |
-| Exit code | 1 |
-| Elapsed seconds | 1.54 |
-| Time limit seconds | 180 |
-| Maximum Java heap | 1200m |
+| Exit code | 0 |
+| Elapsed seconds | 86.22 |
+| Time limit seconds | 1800 |
+| Maximum Java heap | 6g |
+| AlgoQuant source commit | `aba178deb0e78dc72184546a1e0934c3abce74a1` |
+| NM Dev source commit | `04c12d1640fb700f52a2f7dc5cadf560040490e6` |
+| Combined runtime SHA-256 | `c1199a1c204cc4ffdf937b756bceacaf30bb64f35a844770490fea268742379b` |
 
-The demo raised an exception or did not return normally. This is not a verified numerical result.
+The original main returned successfully without a detected calculation error. Read its assumptions before interpreting it.
 
 ## Reproduce the calculation
 
@@ -67,42 +70,49 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 
 ## Observed output
 
-**This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
-
 ```text
-
-java.lang.RuntimeException: error in estimatedPopulationEigenvalues: java.lang.RuntimeException: eigenvalue failed to converge, the maximum number of iterations (2) is reached
-	at dev.nm.stat.covariance.nlshrink.TauEstimator.estimatedPopulationEigenvalues(qgb:72)
-	at dev.nm.stat.covariance.nlshrink.LedoitWolf2016$Result.<init>(mkb:166)
-	at dev.nm.stat.covariance.nlshrink.LedoitWolf2016$Result.<init>(mkb:79)
-	at dev.nm.stat.covariance.nlshrink.LedoitWolf2016.estimate(mkb:220)
-	at tech.nmfin.algoquant.demo.model.portfoliooptimization.CovarianceComparisonDemo.compare(CovarianceComparisonDemo.java:131)
-	at tech.nmfin.algoquant.demo.model.portfoliooptimization.CovarianceComparisonDemo.run(CovarianceComparisonDemo.java:87)
-	at tech.nmfin.algoquant.demo.model.portfoliooptimization.CovarianceComparisonDemo.main(CovarianceComparisonDemo.java:77)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:38)
+11:15:33.078 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [4344.572725874731, 3494.637219698951, 9505.99514955521]
+11:15:33.840 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [2.216045026456306, 1.5564757234024658, 1.6035821224860627]
+11:15:34.263 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [301973.32603712543, 268269.08395571995, 259258.5429748724]
+11:15:40.553 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [1.1559490934510606, 0.9048256434251443, 1.0905858677559623]
+11:15:59.987 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [8448.809640229512, 6257.929002102012, 5885.665645629329]
+11:16:18.493 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [7.718796892460403, 5.123240367830349, 5.156138884041344]
+11:16:25.991 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [747255.8533433342, 660042.2385080961, 658581.9898547676]
+11:16:50.197 [main] INFO  t.n.a.d.m.p.CovarianceComparisonDemo - distances/errors: [8.811407541288565, 6.809286873694928, 7.016132103979931]
 ```
 
-## Diagnostic and prerequisites
+## Charts from this run
 
-```text
-DEMO_RUNNER_FAILURE java.lang.RuntimeException
-java.lang.RuntimeException: error in estimatedPopulationEigenvalues: java.lang.RuntimeException: eigenvalue failed to converge, the maximum number of iterations (2) is reached
-```
+### Covariance eigenvalue estimation errors — part 1
+
+Euclidean distance between covariance eigenvalue vectors. Scenario order follows main; dimensions, distributions and scales differ. These errors are not investment returns and do not establish a universal estimator ranking.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/CovarianceComparisonDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/CovarianceComparisonDemo-chart-01.png)
+
+### Covariance eigenvalue estimation errors — part 2
+
+Euclidean distance between covariance eigenvalue vectors. Scenario order follows main; dimensions, distributions and scales differ. These errors are not investment returns and do not establish a universal estimator ranking.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/CovarianceComparisonDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/CovarianceComparisonDemo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download CovarianceComparisonDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/CovarianceComparisonDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download CovarianceComparisonDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/CovarianceComparisonDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/derived-charts/charts.json` | 3 |
+| `files/derived-charts/charts.json` | 1289 |
+| `files/derived-charts/derived-01.csv` | 902 |
+| `files/derived-charts/derived-01.png` | 168404 |
+| `files/derived-charts/derived-02.csv` | 316 |
+| `files/derived-charts/derived-02.png` | 79693 |
 
 ## Interpreting the result
 
-Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
+Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

@@ -6,7 +6,7 @@
 **These examples are tutorials that teach how to use AlgoQuant. Their numerical results are incidental and irrelevant to their teaching purpose.** Use them to learn API calls, simulation setup, data flow and reporting. The technical examples use synthetic quick-mode data. Read a result here as an illustration of a library call, not as investment evidence.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/f497645628296f441e1e254127a7547d15106bbc/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Related papers introduction
@@ -56,17 +56,20 @@ are separate models, not interchangeable solver settings.
 
 | Item | Value |
 | --- | --- |
-| Status | failed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
-| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
+| Status | completed |
+| Run | [39122217560](https://github.com/nmltd/algoquant/actions/runs/39122217560) |
+| UTC publication | 2026-10-18 11:43 UTC |
+| Source commit | f497645628296f441e1e254127a7547d15106bbc |
 | Data mode | original main defaults |
-| Exit code | 1 |
-| Elapsed seconds | 0.72 |
-| Time limit seconds | 180 |
-| Maximum Java heap | 1200m |
+| Exit code | 0 |
+| Elapsed seconds | 7.71 |
+| Time limit seconds | 1800 |
+| Maximum Java heap | 6g |
+| AlgoQuant source commit | `aba178deb0e78dc72184546a1e0934c3abce74a1` |
+| NM Dev source commit | `04c12d1640fb700f52a2f7dc5cadf560040490e6` |
+| Combined runtime SHA-256 | `c1199a1c204cc4ffdf937b756bceacaf30bb64f35a844770490fea268742379b` |
 
-The demo raised an exception or did not return normally. This is not a verified numerical result.
+The original main returned successfully without a detected calculation error. Read its assumptions before interpreting it.
 
 ## Reproduce the calculation
 
@@ -81,77 +84,52 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 
 ## Observed output
 
-**This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
-
 ```text
-
-09:14:15.932 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,119 - Markowitz model weights: [0.000000, 0.091766, 0.089007, 0.250419, 0.052848, 0.158530, 0.104201, 0.182553, 0.048576, 0.022100] 
-09:14:15.948 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,129 - BlackLitterman model weights: [0.057903, 0.086740, 0.086342, 0.126650, 0.128685, 0.108934, 0.089547, 0.142704, 0.089683, 0.082813] 
-09:14:15.982 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo,139 - Corvalan2005 model weights: [0.118030, 0.102017, 0.067548, 0.120184, 0.089430, 0.097481, 0.103445, 0.118982, 0.094115, 0.088767] 
-09:14:16.012 [main] ERROR t.n.a.m.p.SOCPOptimizationAlgorithm,52 - SOCP failed to compute optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
-PrimalDualInteriorPointMinimizer1: null
-tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
-PrimalDualInteriorPointMinimizer1: null
-r = {0.000778398085230571300000000000, 0.004410147057789686000000000000, 0.018936707149300600000000000000, -0.004330670173974114000000000000, 0.012076886624596390000000000000, 0.022946638507040696000000000000, -0.012933806366649574000000000000, -0.009415530050972891000000000000, 0.009718126864375684000000000000, -0.006980434396789792000000000000, }
-V = {{0.186932152965119560000000000000, -0.012636269597900730000000000000, 0.031330641678227696000000000000, -0.023427038878390958000000000000, -0.084452709895808730000000000000, 0.050466377542368386000000000000, 0.074526130031545400000000000000, -0.032041489775750040000000000000, 0.095217671280920330000000000000, -0.007760553233886977000000000000, },
-{-0.012636269597900730000000000000, 0.085731687179539620000000000000, 0.017226397191531720000000000000, 0.018507438224685153000000000000, 0.026181086162084522000000000000, 0.037802441798344015000000000000, -0.029577518059774675000000000000, -0.080847681067478460000000000000, -0.038958621745139030000000000000, 0.047307750753263766000000000000, },
-{0.031330641678227696000000000000, 0.017226397191531720000000000000, 0.166661477284924200000000000000, 0.021923149503245712000000000000, -0.008810310246091475000000000000, -0.039995512486070424000000000000, -0.000419561740898738700000000000, -0.078962412630741540000000000000, 0.041234317138803970000000000000, 0.020073151797821705000000000000, },
-{-0.023427038878390958000000000000, 0.018507438224685153000000000000, 0.021923149503245712000000000000, 0.090782244431382900000000000000, 0.041344236350423730000000000000, -0.095518357375127100000000000000, -0.022258256994236565000000000000, -0.042088643772912350000000000000, -0.034377244778978410000000000000, 0.034031150775718520000000000000, },
-{-0.084452709895808730000000000000, 0.026181086162084522000000000000, -0.008810310246091475000000000000, 0.041344236350423730000000000000, 0.145912818938914750000000000000, -0.069556762029228710000000000000, -0.034403443274285400000000000000, 0.018254149845624085000000000000, -0.102024855507975560000000000000, -0.024086162129311472000000000000, },
-{0.050466377542368386000000000000, 0.037802441798344015000000000000, -0.039995512486070424000000000000, -0.095518357375127100000000000000, -0.069556762029228710000000000000, 0.231142563000980020000000000000, -0.022053787959799730000000000000, -0.038031023321161615000000000000, 0.058376593430361216000000000000, 0.028752692159133574000000000000, },
-{0.074526130031545400000000000000, -0.029577518059774675000000000000, -0.000419561740898738700000000000, -0.022258256994236565000000000000, -0.034403443274285400000000000000, -0.022053787959799730000000000000, 0.091075912663136750000000000000, 0.034403407720285550000000000000, 0.028452700495708347000000000000, -0.055336527053429486000000000000, },
-{-0.032041489775750040000000000000, -0.080847681067478460000000000000, -0.078962412630741540000000000000, -0.042088643772912350000000000000, 0.018254149845624085000000000000, -0.038031023321161615000000000000, 0.034403407720285550000000000000, 0.168079398190702220000000000000, -0.004119042638051827000000000000, -0.074150974298550400000000000000, },
-{0.095217671280920330000000000000, -0.038958621745139030000000000000, 0.041234317138803970000000000000, -0.034377244778978410000000000000, -0.102024855507975560000000000000, 0.058376593430361216000000000000, 0.028452700495708347000000000000, -0.004119042638051827000000000000, 0.115891700428624400000000000000, -0.015161801828408992000000000000, },
-{-0.007760553233886977000000000000, 0.047307750753263766000000000000, 0.020073151797821705000000000000, 0.034031150775718520000000000000, -0.024086162129311472000000000000, 0.028752692159133574000000000000, -0.055336527053429486000000000000, -0.074150974298550400000000000000, -0.015161801828408992000000000000, 0.205556705833005840000000000000, },
-}
-lambda = 20.000000000000000000000000000000
-
-	at tech.nmfin.algoquant.model.portfoliooptimization.SOCPOptimizationAlgorithm.s(jg:95)
-	at tech.nmfin.algoquant.model.portfoliooptimization.SOCPOptimizationAlgorithm.getOptimalWeights(jg:150)
-	at tech.nmfin.algoquant.demo.model.portfoliooptimization.PortfolioOptimComparisons1Demo.run(PortfolioOptimComparisons1Demo.java:146)
-	at tech.nmfin.algoquant.demo.model.portfoliooptimization.PortfolioOptimComparisons1Demo.main(PortfolioOptimComparisons1Demo.java:101)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:38)
-Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
-PrimalDualInteriorPointMinimizer1: null
-	at tech.nmfin.algoquant.model.portfoliooptimization.socp.SimpleSOCPPortfolio.getOptimalWeights(ae:44)
-	at tech.nmfin.algoquant.model.portfoliooptimization.SOCPOptimizationAlgorithm.getOptimalWeights(jg:50)
-	... 7 more
-```
-
-## Diagnostic and prerequisites
-
-```text
-DEMO_RUNNER_FAILURE tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException
-tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
-Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+11:15:54.991 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - Markowitz model weights: [0.000000, 0.091766, 0.089007, 0.250419, 0.052848, 0.158530, 0.104201, 0.182553, 0.048576, 0.022100] 
+11:15:55.015 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - BlackLitterman model weights: [0.057903, 0.086740, 0.086342, 0.126650, 0.128685, 0.108934, 0.089547, 0.142704, 0.089683, 0.082813] 
+11:15:55.065 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - Corvalan2005 model weights: [0.118030, 0.102017, 0.067548, 0.120184, 0.089430, 0.097481, 0.103445, 0.118982, 0.094115, 0.088767] 
+11:15:55.150 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - SOCP model weights: [-0.001007, -0.002236, 0.003561, 0.003692, 0.007567, 0.006191, -0.000627, 0.000360, 0.005587, -0.000938] 
+11:15:55.195 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - EqualCor model weights: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000] 
+11:15:55.199 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - EqualMean model weights: [0.250000, 0.201146, 0.000000, 0.201146, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.093392] 
+11:15:55.299 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - EqualWeights model weights: [0.100000, 0.100000, 0.100000, 0.100000, 0.100000, 0.100000, 0.100000, 0.100000, 0.100000, 0.100000] 
+optimal eta = 2.500000
+11:15:56.272 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - SAAM model weights: [0.000000, 0.096615, 0.086594, 0.251677, 0.046686, 0.155084, 0.108279, 0.185712, 0.045388, 0.023967] 
+optimal eta = 3.500000
+11:15:56.894 [main] INFO  t.n.a.d.m.p.PortfolioOptimComparisons1Demo - CorvalanSAAM model weights: [0.079559, 0.090477, 0.081215, 0.115986, 0.064277, 0.181027, 0.109558, 0.100628, 0.083025, 0.094247] 
 ```
 
 ## Charts from this run
 
-### Optimizer allocation vectors
+### Optimizer allocation vectors — part 1
 
 Input asset-column indices; weights are fractions, not monetary P/L. Printed precision is retained.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/PortfolioOptimComparisons1Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/PortfolioOptimComparisons1Demo-chart-01.png)
+
+### Optimizer allocation vectors — part 2
+
+Input asset-column indices; weights are fractions, not monetary P/L. Printed precision is retained.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/PortfolioOptimComparisons1Demo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/PortfolioOptimComparisons1Demo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/derived-charts/charts.json` | 497 |
-| `files/derived-charts/derived-01.csv` | 379 |
-| `files/derived-charts/derived-01.png` | 58276 |
+| `files/derived-charts/charts.json` | 1019 |
+| `files/derived-charts/derived-01.csv` | 2119 |
+| `files/derived-charts/derived-01.png` | 137932 |
+| `files/derived-charts/derived-02.csv` | 1064 |
+| `files/derived-charts/derived-02.png` | 85730 |
 
 ## Interpreting the result
 
-Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
+Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

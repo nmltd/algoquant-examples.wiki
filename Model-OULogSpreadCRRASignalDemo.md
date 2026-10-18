@@ -6,7 +6,7 @@
 This quantitative model reference is provided for study, further research and application within the AlgoQuant framework. Read the research idea and implementation choices separately from the execution record.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Paper introduction
@@ -52,8 +52,8 @@ provenance of the Jurek-named class.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
+| Run | [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151) |
+| UTC publication | 2026-10-18 11:43 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -196,29 +196,29 @@ gamma = 10000.000000, number of sims = 10000, min Sharpe = 7.209, mean Sharpe = 
 
 Generated-path diagnostics; fixed-W sizing in the source is retained. These are printed observations, not a reconstructed self-financing backtest.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-chart-01.png)
 
 ### OU diagnostic path 2
 
 Generated-path diagnostics; fixed-W sizing in the source is retained. These are printed observations, not a reconstructed self-financing backtest.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-02.png)
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-chart-02.png)
 
 ### Reported Monte Carlo Sharpe summary
 
 Uses printed Monte Carlo summaries and the demo’s Sharpe convention; not independently annualized or validated.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-03.png)
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo-chart-03.png)
 
 ## Downloadable evidence
 
-[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -234,4 +234,4 @@ Derived from `stdout.log` using the precision available in that file. [Download 
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

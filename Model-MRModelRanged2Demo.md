@@ -6,7 +6,7 @@
 This quantitative model reference is provided for study, further research and application within the AlgoQuant framework. Read the research idea and implementation choices separately from the execution record.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/volarb/MRModelRanged2Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/volarb/MRModelRanged2Demo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/f497645628296f441e1e254127a7547d15106bbc/src/main/java/tech/nmfin/algoquant/demo/model/volarb/MRModelRanged2Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/volarb/MRModelRanged2Demo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Strategy introduction
@@ -46,17 +46,20 @@ a property guaranteed by this policy.
 
 | Item | Value |
 | --- | --- |
-| Status | failed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
-| Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
+| Status | completed |
+| Run | [39122217560](https://github.com/nmltd/algoquant/actions/runs/39122217560) |
+| UTC publication | 2026-10-18 11:43 UTC |
+| Source commit | f497645628296f441e1e254127a7547d15106bbc |
 | Data mode | original main defaults |
-| Exit code | 1 |
-| Elapsed seconds | 1.25 |
-| Time limit seconds | 180 |
-| Maximum Java heap | 1200m |
+| Exit code | 0 |
+| Elapsed seconds | 9.64 |
+| Time limit seconds | 1800 |
+| Maximum Java heap | 6g |
+| AlgoQuant source commit | `aba178deb0e78dc72184546a1e0934c3abce74a1` |
+| NM Dev source commit | `04c12d1640fb700f52a2f7dc5cadf560040490e6` |
+| Combined runtime SHA-256 | `c1199a1c204cc4ffdf937b756bceacaf30bb64f35a844770490fea268742379b` |
 
-The demo raised an exception or did not return normally. This is not a verified numerical result.
+The original main returned successfully without a detected calculation error. Read its assumptions before interpreting it.
 
 ## Reproduce the calculation
 
@@ -71,53 +74,39 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 
 ## Observed output
 
-**This is an incomplete or blocked run. Output below is diagnostic or partial, not a verified strategy result.**
-
 ```text
-
-java.time.format.DateTimeParseException: Text '2011-03-04 00:00:14:001' could not be parsed, unparsed text found at index 22
-	at java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:1952)
-	at java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:1851)
-	at java.time.LocalDateTime.parse(LocalDateTime.java:492)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXFileUtils.parseDateTime(sjb:186)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXFileUtils.toData(sjb:232)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory.loadFromFile(meb:199)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory$2$1.s(meb:56)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory$2$1.p(meb:81)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory$2$1.s(meb:21)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory$2$1.<init>(meb:30)
-	at tech.nmfin.algoquant.data.historicaldata.gaincapital.GainCapitalFXCacheFactory$2.iterator(meb:88)
-	at tech.nmfin.algoquant.execution.component.simulator.DynamicEventQueue.enqueueEventIterable(ehb:82)
-	at tech.nmfin.algoquant.execution.component.simulator.SimpleSimulator.s(ujb:252)
-	at java.util.LinkedHashMap$LinkedValues.forEach(LinkedHashMap.java:608)
-	at java.util.Collections$UnmodifiableCollection.forEach(Collections.java:1082)
-	at tech.nmfin.algoquant.execution.component.simulator.SimpleSimulator.s(ujb:396)
-	at tech.nmfin.algoquant.execution.component.simulator.SimpleSimulator.run(ujb:97)
-	at tech.nmfin.algoquant.demo.model.volarb.MRModelRanged2Demo.main(MRModelRanged2Demo.java:134)
-	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.lang.reflect.Method.invoke(Method.java:498)
-	at ModelDemoRunner.main(ModelDemoRunner.java:38)
+11:14:29.325 [main] INFO  t.n.a.demo.model.volarb.MRModelRanged2Demo - Performance Report:
+Product	Execution Count	Profit Loss	Information Ratio For Trades	Omega For Trades
+AUD/USD	5.0	-0.001999999978579581	-0.10280627680451036	-0.24881979948688263
+NZD/USD	5.0	0.0037999999476596713	0.44082010280025963	2.7513922320368223
+Total	10.0	0.0017999999690800905	0.12604770394980278	0.39852004843181377
 ```
 
-## Diagnostic and prerequisites
+## Charts from this run
 
-```text
-DEMO_RUNNER_FAILURE java.time.format.DateTimeParseException
-java.time.format.DateTimeParseException: Text '2011-03-04 00:00:14:001' could not be parsed, unparsed text found at index 22
-```
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/MRModelRanged2Demo-chart-01.png)
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/MRModelRanged2Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/MRModelRanged2Demo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download MRModelRanged2Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MRModelRanged2Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download MRModelRanged2Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/MRModelRanged2Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
-| `files/derived-charts/charts.json` | 3 |
+| `files/charts/chart-01.png` | 180252 |
+| `files/derived-charts/charts.json` | 521 |
+| `files/derived-charts/derived-01.csv` | 548 |
+| `files/derived-charts/derived-01.png` | 100184 |
 
 ## Interpreting the result
 
-Use the first relevant exception and the source configuration to resolve the prerequisite or code issue, then rerun. A missing dataset requires the correct original schema and period; substituting synthetic values would be a different experiment. A timeout establishes only that this bounded attempt did not finish.
+Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).

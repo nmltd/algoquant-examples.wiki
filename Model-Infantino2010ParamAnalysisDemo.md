@@ -6,7 +6,7 @@
 This quantitative model reference is provided for study, further research and application within the AlgoQuant framework. Read the research idea and implementation choices separately from the execution record.
 <!-- PAGE_CATEGORY_END -->
 
-[All examples and documentation](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.html)
+[Tutorials and quantitative model references](https://github.com/nmltd/algoquant-examples/wiki/Home) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.html)
 
 <!-- MODEL_INTRO_START -->
 ## Paper introduction
@@ -51,8 +51,8 @@ interval are not holdout validation.
 | Item | Value |
 | --- | --- |
 | Status | completed |
-| Run | 39114360151 |
-| UTC publication | 2026-10-18 09:54 UTC |
+| Run | [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151) |
+| UTC publication | 2026-10-18 11:43 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -191,27 +191,27 @@ Total	29.477018838748336	142.19936251305413	0.341080253367501	2.5542963701326094
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-01.png)
 
-![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-02.png)
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-02.png)
 
-![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-03.png)
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-03.png)
 
-![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-04.png)
+![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-04.png)
 
-![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-05.png)
+![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-05.png)
 
 ### Reported performance statistics
 
 H=1,21,…,201 observations, matching the source parameter sweep; in-sample sensitivity, not holdout performance.
 
-Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
 
-![Chart 6](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-06.png)
+![Chart 6](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo-chart-06.png)
 
 ## Downloadable evidence
 
-[Download Infantino2010ParamAnalysisDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Infantino2010ParamAnalysisDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/demo-repairs-20261018-39124210734/Infantino2010ParamAnalysisDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -228,4 +228,4 @@ Derived from `stdout.log` using the precision available in that file. [Download 
 
 Read the reported units: optimizer weights, model-fit coefficients, forecast correlations and simulated P/L are different outputs. Synthetic runs demonstrate the API rather than historical market returns. Inspect undefined values and open positions instead of replacing them with zero. Chart exports visualize exactly this run.
 
-For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md).
+For model assumptions, original publications and adaptation limits, use the [literature guide](https://github.com/nmltd/algoquant-examples/blob/b5ff14254bd3f89035d8e96d7499713c1def27f7/docs/model-literature.md).
