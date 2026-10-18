@@ -1,6 +1,20 @@
 # GMA12Demo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/kst1995/GMA12Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/kst1995/GMA12Demo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/kst1995/GMA12Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/kst1995/GMA12Demo.html)
+
+<!-- MODEL_INTRO_START -->
+## Related papers introduction
+
+[Knight, Satchell and Tran (1995), *Statistical modelling of asymmetric risk in asset returns*](https://doi.org/10.1080/13504869500000009) motivates modeling positive and negative return behavior separately. In this example, a return process is the input to an analytical trading-rule calculation, rather than a historical portfolio backtest.
+
+A related theoretical reference is [Emmanuel Acar and Stephen Satchell (1997), *A theoretical analysis of trading rules: an application to the moving average case with Markovian returns*](https://doi.org/10.1080/135048697334791). It studies moving-average trading rules under an assumed return process. The general lesson is that a rule's behavior depends on the distribution and serial dependence of returns, not just its moving-average parameters.
+
+The publication abstracts/identities were checked, but the full derivations were not independently reviewed. The Acar–Satchell paper is related literature: an exact equivalence between its assumptions and `GMA12` has not been established. The printed trade quantities are model-based calculations, not realized account performance.
+
+### How this demo connects to the idea
+
+Convert Yahoo adjusted closes to log returns, call KnightSatchellTran1995MLE.fitModel, then construct GMA12. PrHoldingTime(1) and ERRLong() are model-derived quantities, not realized Sharpe ratios or total portfolio returns. Fitting an asymmetric return law does not by itself establish stable out-of-sample trend profitability.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

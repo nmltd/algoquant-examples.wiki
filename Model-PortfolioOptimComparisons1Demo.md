@@ -1,6 +1,20 @@
 # PortfolioOptimComparisons1Demo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PortfolioOptimComparisons1Demo.html)
+
+<!-- MODEL_INTRO_START -->
+## Related papers introduction
+
+This is a comparison of different allocation ideas, rather than an implementation of one paper. [Markowitz (1952), *Portfolio Selection*](https://doi.org/10.1111/j.1540-6261.1952.tb01525.x), balances expected return against covariance-based risk. [Black and Litterman (1992), *Global Portfolio Optimization*](https://people.duke.edu/~charvey/Teaching/BA453_2006/Black_Litterman_Global_Portfolio_Optimization_1992.pdf), combines an equilibrium starting point with investor views and uncertainty about those views.
+
+[Corvalán (2005), *Well Diversified Efficient Portfolios*](https://www.bcentral.cl/contenido/-/details/documento-de-trabajo-n-336), seeks diversification among nearly equivalent risk–return allocations. [Lai, Xing and Chen (2011)](https://doi.org/10.1214/10-AOAS422) address uncertainty in estimated means and covariances using predictive reasoning and resampling. These approaches answer different questions, so their risk parameters and assumptions are not directly interchangeable.
+
+The demo's common synthetic return matrix makes computed weights comparable on that input; it does not establish an out-of-sample winner. Its Black–Litterman wrapper supplies equal market weights and sample means as views, rather than eliciting independent investor forecasts. The literature guide records the review scope for each reference; the Black–Litterman scan was inspected, but detailed derivations were not independently verified.
+
+### How this demo connects to the idea
+
+Compares multiple optimizer families on one synthetic return matrix. Black–Litterman combines equilibrium information with views. The wrapper assumes equal market weights, sample means as views and tau=1/T; this demo supplies risk aversion rather than explicit investor views. Other branches use Markowitz, Corvalán, smart-beta assumptions and Lai-style resampling. These are separate models, not interchangeable solver settings.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

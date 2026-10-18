@@ -1,6 +1,20 @@
 # PerformanceOptimizedYahooEODPortfolioDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PerformanceOptimizedYahooEODPortfolioDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PerformanceOptimizedYahooEODPortfolioDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/PerformanceOptimizedYahooEODPortfolioDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/PerformanceOptimizedYahooEODPortfolioDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Strategy introduction
+
+This example searches for a portfolio using a user-defined performance objective. No single original paper has been established for this particular combination of information ratio, profit and drawdown, so it is documented as an application of the library rather than given an invented paper attribution.
+
+The important idea is that a performance statistic can become an optimization target. Normalization coefficients and objective weights determine how conflicting goals are balanced; they are different from the final asset allocation weights. A search can improve its chosen score on the sample without discovering a relationship that persists afterward.
+
+Read this tutorial as a lesson in assembling and evaluating a portfolio-search workflow. To draw an investment conclusion, use independent evaluation data, verify the cost and turnover assumptions, and inspect the actual account path as well as the objective score. The following implementation section identifies the concrete components used here.
+
+### How this demo connects to the idea
+
+This is an application-level search over weighted performance objectives, not a named single- publication model. The template combines information ratio, profit and drawdown with normalization coefficients. Those objective coefficients are not asset allocation weights, and optimizing a backtest statistic can overfit its sample.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

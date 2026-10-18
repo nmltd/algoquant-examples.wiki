@@ -1,6 +1,20 @@
 # JanuaryEffectStrategyDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/januaryeffect/JanuaryEffectStrategyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/januaryeffect/JanuaryEffectStrategyDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/januaryeffect/JanuaryEffectStrategyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/januaryeffect/JanuaryEffectStrategyDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Related paper introduction
+
+[Michael S. Rozeff and William R. Kinney Jr., *Capital market seasonality: The case of stock returns* (1976)](https://doi.org/10.1016/0304-405X(76)90028-3) reports evidence that average monthly NYSE returns differed across the calendar, with unusually large January returns contributing strongly to the pattern. Its historical sample covers 1904–1974, and the abstract notes an exception in 1929–1940.
+
+That is evidence of a historical seasonal pattern, not a rule that every stock rises in January or a guarantee that the effect survives costs. A calendar strategy still needs an explicit universe, entry and exit dates, sizing, data conventions and an evaluation period.
+
+The paper is related empirical background only. This demo uses its own January-effect policy and dataset; it does not reproduce the paper's sample or statistical tests. The introduction is based on the original publisher abstract, not a full-text replication review.
+
+### How this demo connects to the idea
+
+This is a calendar-rule illustration: schedule daily callbacks, open one unit near year-end and flatten after the configured new-year date. The code does not estimate a seasonal premium or implement a causal explanation of the January effect. It is not presented as a replication of a specific empirical publication.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

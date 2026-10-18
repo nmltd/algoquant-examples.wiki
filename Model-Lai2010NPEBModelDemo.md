@@ -1,6 +1,20 @@
 # Lai2010NPEBModelDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/Lai2010NPEBModelDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/Lai2010NPEBModelDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/Lai2010NPEBModelDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/Lai2010NPEBModelDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[Tze Leung Lai, Haipeng Xing and Zehao Chen, *Mean–variance portfolio optimization when means and covariances are unknown* (2011)](https://doi.org/10.1214/10-AOAS422) addresses a practical weakness of plug-in mean–variance optimization: historical estimates are uncertain, yet a naive optimizer treats them as known.
+
+The paper formulates allocation using predictive return uncertainty and develops a nonparametric empirical Bayes (NPEB) approach with resampling. Conceptually, the investor should account for estimation risk when evaluating an allocation, rather than optimize once using a single estimated mean and covariance matrix. The method is compared with alternative allocation procedures in numerical and empirical examples.
+
+Its conclusions depend on the statistical modeling and resampling design. The Java API retains `Lai2010`, but the cited journal paper is from 2011. Resampler selection, shrinkage, bootstrap count, risk preference and rebalancing are explicit demo choices, not interchangeable settings guaranteed to reproduce the article's tables. Sections 3–4 of the original text were reviewed.
+
+### How this demo connects to the idea
+
+The active configuration uses Lai2010NPEBModel, a long-only MV optimizer, Ledoit–Wolf moments, an AR resampler, 100 bootstraps, lambda=1.4, a one-year calibration window and quarterly rebalancing. These choices adapt the framework; they do not reproduce all models or tables from the article. Follow the template’s data interval and rebalance strategy separately from the CSV exporters.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

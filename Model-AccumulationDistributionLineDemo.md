@@ -1,6 +1,22 @@
 # AccumulationDistributionLineDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/technical/AccumulationDistributionLineDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Strategy introduction
+
+This is a technical-indicator tutorial. No single original research paper has been established as the source of this exact demo policy, so the introduction explains its mechanics rather than attributing it to an unverified publication.
+
+An indicator transforms observed price or volume history into a statistic. A strategy adds decisions about when the statistic is available, what constitutes an entry or exit, how large a position to hold and how orders are executed. Those extra choices determine account performance; an indicator series alone is not a backtest.
+
+The recorded run uses the documented synthetic quick-mode inputs, so it teaches the AlgoQuant API rather than measuring a historical market opportunity. Read the specific mechanism below together with the signal, order, simulation and report code. Distinguish periods measured in observations from calendar time and avoid treating parameter tuning on one sample as independent validation.
+
+### How this demo connects to the idea
+
+Accumulation/distribution aggregates volume signed by the close’s location within its high-low range. The demo combines that indicator with smoothed price changes. Its actual target rule, documented above, is an example policy and is not evidence that a divergence signal has positive expected return.
+
+The accumulation/distribution line weights volume by where the close lies within the high–low range and accumulates that signed flow. It is a price/volume indicator, not a direct observation of investor buying and selling.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

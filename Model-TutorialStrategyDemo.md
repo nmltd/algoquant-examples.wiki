@@ -1,6 +1,20 @@
 # TutorialStrategyDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/tutorial/TutorialStrategyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/tutorial/TutorialStrategyDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/tutorial/TutorialStrategyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/tutorial/TutorialStrategyDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Strategy introduction
+
+This is an event-driven API lesson rather than a model attributed to a research paper. Its purpose is to show how market data reaches a strategy, how the strategy creates orders and how the simulator records executions and performance.
+
+A complete backtest requires more than a signal formula: data timing, order sizing, fills, account valuation and reporting must agree. Following those components in a small example helps explain how to call the library before introducing a more elaborate statistical model.
+
+The selected rule is instructional. Neither a completed simulator run nor an exported chart validates the rule as an investment strategy. Use the source and observed output to learn the execution lifecycle and identify which assumptions a future production strategy would need to make explicit.
+
+### How this demo connects to the idea
+
+This is an event-handling lesson rather than a published econometric model. Price direction selects a fixed signed-unit target and the existing position determines the incremental order. See TutorialStrategy for equal-price behavior and the companion demo for monthly sampling.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

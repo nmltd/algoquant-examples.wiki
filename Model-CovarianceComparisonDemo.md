@@ -1,6 +1,20 @@
 # CovarianceComparisonDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/CovarianceComparisonDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Related papers introduction
+
+[Olivier Ledoit and Michael Wolf, *A well-conditioned estimator for large-dimensional covariance matrices* (2004)](https://doi.org/10.1016/S0047-259X(03)00096-4) addresses noisy sample covariance estimates, especially when the number of assets is large relative to the observations. Shrinkage combines sample information with a more structured target to reduce estimation error and improve conditioning.
+
+Their later [*Nonlinear shrinkage estimation of large-dimensional covariance matrices* (2012)](https://doi.org/10.1214/12-AOS989) adjusts sample eigenvalues nonlinearly rather than applying one common linear shrinkage rule. These are covariance-estimation methods; a better matrix estimate does not, on its own, specify a trading strategy.
+
+This page provides conceptual background from the original publication abstracts. The demo compares sample covariance with the library's `LedoitWolf2004` and `LedoitWolf2016` implementations. The latter class name alone does not establish which version or numerical procedure exactly matches either reference. Read the invoked API and convergence diagnostics; this run's eigensolver failure prevents a completed comparison.
+
+### How this demo connects to the idea
+
+This example compares estimators; it does not define a stand-alone trading model. Covariance summarizes joint variability of returns, so data frequency, demeaning, sample size and asset ordering affect the optimizer input. Inspect each estimator invoked before interpreting a numerical difference.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

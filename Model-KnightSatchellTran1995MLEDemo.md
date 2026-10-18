@@ -1,6 +1,20 @@
 # KnightSatchellTran1995MLEDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/kst1995/KnightSatchellTran1995MLEDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/kst1995/KnightSatchellTran1995MLEDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/kst1995/KnightSatchellTran1995MLEDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/kst1995/KnightSatchellTran1995MLEDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[J. L. Knight, S. E. Satchell and K. C. Tran, *Statistical modelling of asymmetric risk in asset returns* (1995)](https://doi.org/10.1080/13504869500000009) develops a return-distribution model that treats positive and negative moves differently. The publisher abstract describes scaled gamma distributions for conditional upward and downward returns, allowing asymmetry that a single symmetric normal distribution cannot capture.
+
+The learning objective is to distinguish a probability model for returns from a trading rule. Fitting parameters or generating a plausible sample does not by itself produce a funded investment account. A fitted asymmetric distribution also needs validation on observations not used to estimate it.
+
+This summary relies on the original publisher abstract and verified publication metadata; full-text derivations were not available for review. The library's generator, estimator and reported parameters should be checked against their own API contracts before claiming an exact paper replication.
+
+### How this demo connects to the idea
+
+Generate N=100 returns from KnightSatchellTran1995, fit them with KnightSatchellTran1995MLE.fitModel and compare generating versus fitted parameters. The parameters supplied to the constructor govern the return generator; GMA12 then computes model- based holding-time and long-return statistics. These are analytical/simulation diagnostics without a funded trading account.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

@@ -1,6 +1,20 @@
 # Dai2011LongOnlyDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/dai2011/Dai2011LongOnlyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/dai2011/Dai2011LongOnlyDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/dai2011/Dai2011LongOnlyDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/dai2011/Dai2011LongOnlyDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[Min Dai, Qing Zhang and Qiji Jim Zhu, *Trend Following Trading under a Regime Switching Model* (2010)](https://doi.org/10.1137/090770552) studies when buying into a rising market and selling into a falling market can be optimal under an explicit price model and transaction costs. The journal publication is from 2010, although the Java package retains `dai2011`.
+
+The market switches between hidden bull and bear regimes. The trader observes prices, not the regime itself, and updates a probability of being in the favorable state using a filtering model. Optimal-stopping arguments characterize buy and sell decisions in terms of that information and the cost of trading. Trend following here therefore has a probabilistic economic interpretation rather than being an arbitrary chart signal.
+
+Optimality is conditional on the assumed regime dynamics, calibrated parameters and cost model; it is not a promise about future market returns. The demo's resampling, calibration windows and position-management choices are additional implementation decisions. The model, filtering and trading-cost sections of the original journal article were reviewed.
+
+### How this demo connects to the idea
+
+Dai2011LongOnly adapts the idea with a three-year burn-in, yearly recalibration, a 21-observation regime-identification window, threshold 0.10 and rho=0. These are example calibration choices, not the paper’s complete experiment. Read its additional sizing and stop logic before comparing results. Initial cash is 1,000,000; report measures mix SIMPLE information-ratio returns with ABSOLUTE Omega inputs, so their scales differ.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

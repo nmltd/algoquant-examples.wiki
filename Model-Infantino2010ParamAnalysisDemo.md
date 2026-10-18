@@ -1,6 +1,20 @@
 # Infantino2010ParamAnalysisDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/infantino2010/Infantino2010ParamAnalysisDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[Leandro R. Infantino and Savion Itzhaki, *Developing high-frequency equities trading models* (MIT MBA thesis, 2010)](https://dspace.mit.edu/handle/1721.1/59122) asks whether common movements across equities can help forecast short-horizon returns. The thesis studies liquid US equities at intraday frequencies, roughly seconds to minutes; it is not a daily moving-average crossover model.
+
+The model uses principal component analysis (PCA) to summarize correlated stock returns with a smaller set of common factors. Regressions relate accumulated past component returns to future accumulated stock returns. This accounts for different stock exposures rather than assuming every stock should follow the same market-average return. The thesis also discusses deciding between mean-reverting and trending behavior.
+
+The useful distinction is between finding common factors, fitting a forecast, and turning that forecast into positions. Evidence of a fitted relationship alone does not establish executable profits after costs. This repository adapts the idea to daily Yahoo data; its observation horizons, universe, sizing and regime settings must be read separately from the thesis. See thesis Sections 2.2–2.4 for the model. The original model sections were reviewed.
+
+### How this demo connects to the idea
+
+Here T=500 is the rolling log-return sample length, k=2 is the retained dimension, N is the filtered IT-stock count, and H=1,21,...,201 is an accumulation/forecast horizon in observations. Regime switching is disabled. SensitivityAnalyzer creates an Infantino2010Strategy per parameter set; synchronized order books supply aligned prices. Infantino2010LongShortConstantValue reads signal.dReturns(), uses fixed per-stock notional and does not automatically invest simulator cash. The configured Commission measure records a statistic; it does not by itself install a broker fee scheme. Search results on the same interval are not holdout validation.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

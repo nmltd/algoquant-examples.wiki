@@ -1,6 +1,20 @@
 # OULogSpreadCRRASignalDemo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/jurek2007/OULogSpreadCRRASignalDemo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[Jakub W. Jurek and Halla Yang, *Dynamic Portfolio Selection in Arbitrage* (2007 working paper)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=882536) studies how a finite-horizon investor with non-myopic preferences should allocate to a mean-reverting arbitrage opportunity, such as an equity spread. A statistical dislocation is not a riskless arbitrage: it can widen before it converges.
+
+The key question is position size, not merely whether a spread is above or below its mean. Optimal exposure depends on the investor's preferences, remaining horizon and the modeled opportunity. A dynamic allocation can therefore differ from a fixed-notional threshold rule.
+
+This summary is limited to the author-submitted publication abstract; the full derivation was not independently reviewed. The Java example generates and fits an OU log spread and evaluates a CRRA allocation rule. Inspect its wealth update carefully: it allocates with fixed `W`, so the displayed calculation should not be interpreted as a fully compounded wealth backtest or a replication of every paper assumption.
+
+### How this demo connects to the idea
+
+The demo generates an OU path, fits it with OUFittingMLE and calls OUSpreadCRRASignal.getOptimalAllocation(price, W, tau). gamma is risk aversion, tau is remaining horizon and r*delta is the rate passed to the signal. W stays fixed while W_new records cumulative wealth, so this is not compounding allocation. Fitting and evaluation use the same generated path. The older Kim/Primbs/Boyd reference is related background, not the provenance of the Jurek-named class.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 

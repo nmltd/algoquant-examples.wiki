@@ -1,6 +1,20 @@
 # Corvalan2005Demo — execution tutorial
 
-[All model results](https://github.com/nmltd/algoquant-examples/wiki/Model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/Corvalan2005Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/Corvalan2005Demo.html)
+[All model results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results) · [Pinned source](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/src/main/java/tech/nmfin/algoquant/demo/model/portfoliooptimization/Corvalan2005Demo.java) · [Javadoc](https://nmltd.github.io/algoquant-examples/tech/nmfin/algoquant/demo/model/portfoliooptimization/Corvalan2005Demo.html)
+
+<!-- MODEL_INTRO_START -->
+## Paper introduction
+
+[Alejandro Corvalán, *Well Diversified Efficient Portfolios* (Central Bank of Chile Working Paper 336, 2005)](https://www.bcentral.cl/contenido/-/details/documento-de-trabajo-n-336) asks why mean–variance portfolios can concentrate in a few assets even when investors want diversification.
+
+The paper argues that treating estimated risk and return as infinitely precise forces an unnecessarily exact choice on the efficient frontier. Allowing a small tolerance around an efficient risk–return point admits many nearly equivalent allocations. A second optimization can then favor diversification within that neighborhood.
+
+The lesson is to separate the selection of a risk–return target from the choice among near-equivalent portfolios. Relaxing the target changes the feasible set; it does not magically improve the estimates. This demo exposes relative return/volatility relaxation parameters and a diversification measure. Their normalization must be read from the library rather than copied directly from a paper tolerance. The original working paper and its two-stage formulation were reviewed; an accessible [original PDF](https://dialnet.unirioja.es/descarga/articulo/1364447.pdf) is also available.
+
+### How this demo connects to the idea
+
+Corvalan2005 in this example exposes the relaxation settings and chosen diversification measure through library classes. Its documented constraints use relative return/volatility relaxations; check that parameterization rather than substituting a tolerance directly from the paper. Weights, estimated risk and forecast return are optimizer outputs, not a realized account-performance report.
+<!-- MODEL_INTRO_END -->
 
 ## What this example teaches
 
