@@ -47,7 +47,7 @@ implemented rule above rather than assuming a textbook divergence interpretation
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |
@@ -80,9 +80,25 @@ FCX	-12.4798653597245	-0.3284903246570363	-0.5624502520244204
 Total	-12.4798653597245	-0.3284903246570363	-0.5624502520244204
 ```
 
+## Charts from this run
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/ChaikinMoneyFlowDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/ChaikinMoneyFlowDemo-chart-01.png)
+
 ## Downloadable evidence
 
-[Download ChaikinMoneyFlowDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/ChaikinMoneyFlowDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download ChaikinMoneyFlowDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/ChaikinMoneyFlowDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 521 |
+| `files/derived-charts/derived-01.csv` | 294 |
+| `files/derived-charts/derived-01.png` | 81883 |
 
 ## Interpreting the result
 

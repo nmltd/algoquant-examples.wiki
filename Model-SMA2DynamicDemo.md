@@ -48,7 +48,7 @@ trailing windows; that procedure is separate from the crossover formula.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |
@@ -85,15 +85,38 @@ Simulation checked: 65 NAV observations; 1 executions.
 09:15:33.159 [main] INFO  t.n.a.d.m.technical.SMA2DynamicDemo,150 - time elapsed: 3623 milliseconds
 ```
 
+## Charts from this run
+
+### Recorded executions/trades
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-chart-01.png)
+
+### CSV performance statistics (panel set 1)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo-chart-02.png)
+
 ## Downloadable evidence
 
-[Download SMA2DynamicDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/SMA2DynamicDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download SMA2DynamicDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2DynamicDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.executions.csv` | 126 |
 | `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.measures.csv` | 428 |
 | `files/log/SMA2DynamicDemo.2026.10.18,09.15.33.trades.csv` | 102 |
+| `files/derived-charts/charts.json` | 1132 |
+| `files/derived-charts/derived-01.csv` | 128 |
+| `files/derived-charts/derived-01.png` | 58002 |
+| `files/derived-charts/derived-02.csv` | 205 |
+| `files/derived-charts/derived-02.png` | 90557 |
 
 ## Interpreting the result
 

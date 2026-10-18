@@ -55,7 +55,7 @@ account-performance report.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -192,9 +192,25 @@ ir(optimal): 0.06689581933377974
 ir(diversified): 0.0612988083569351
 ```
 
+## Charts from this run
+
+### Optimizer allocation vectors
+
+Input asset-column indices; weights are fractions, not monetary P/L. Printed precision is retained.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Corvalan2005Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Corvalan2005Demo-chart-01.png)
+
 ## Downloadable evidence
 
-[Download Corvalan2005Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Corvalan2005Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Corvalan2005Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Corvalan2005Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 497 |
+| `files/derived-charts/derived-01.csv` | 301 |
+| `files/derived-charts/derived-01.png` | 56146 |
 
 ## Interpreting the result
 

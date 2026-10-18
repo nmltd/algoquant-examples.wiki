@@ -46,7 +46,7 @@ trailing windows; that procedure is separate from the crossover formula.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |
@@ -80,9 +80,25 @@ Total	168.88069888786413	4.956691890113746	Infinity	84.98720930763326
 09:14:29.181 [main] INFO  t.n.a.d.model.technical.SMA2Demo020,154 - There are 11 executions.
 ```
 
+## Charts from this run
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2Demo020-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2Demo020-chart-01.png)
+
 ## Downloadable evidence
 
-[Download SMA2Demo020.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/SMA2Demo020.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download SMA2Demo020.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/SMA2Demo020.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 521 |
+| `files/derived-charts/derived-01.csv` | 280 |
+| `files/derived-charts/derived-01.png` | 81228 |
 
 ## Interpreting the result
 

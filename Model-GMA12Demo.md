@@ -44,7 +44,7 @@ establish stable out-of-sample trend profitability.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -96,9 +96,45 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 09:12:55.713 [main] INFO  t.n.a.demo.model.kst1995.GMA12Demo,107 - the expected pnl for a long position: 0.13909597851782685
 ```
 
+## Charts from this run
+
+### Analytical trading-rule quantities
+
+Printed analytical quantities at the reported parameter estimates; not historical account returns.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-chart-01.png)
+
+### Fitted distribution parameters — part 1
+
+Parameter axes are separate. Record order is preserved; estimated parameters are not investment performance.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-chart-02.png)
+
+### Fitted distribution parameters — part 2
+
+Parameter axes are separate. Record order is preserved; estimated parameters are not investment performance.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo-chart-03.png)
+
 ## Downloadable evidence
 
-[Download GMA12Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/GMA12Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download GMA12Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/GMA12Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 1540 |
+| `files/derived-charts/derived-01.csv` | 158 |
+| `files/derived-charts/derived-01.png` | 53099 |
+| `files/derived-charts/derived-02.csv` | 151 |
+| `files/derived-charts/derived-02.png` | 99811 |
+| `files/derived-charts/derived-03.csv` | 46 |
+| `files/derived-charts/derived-03.png` | 41097 |
 
 ## Interpreting the result
 

@@ -42,7 +42,7 @@ is a new historical observation or a reproduction of the paper’s market test.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -179,13 +179,26 @@ volatility = 0.232834
 09:13:24.227 [main] INFO  t.n.a.d.m.d.BootstrapSimulationDemo,263 - saving reports done.
 ```
 
+## Charts from this run
+
+### Reported performance statistics
+
+Totals in printed report order; these are separate runs/configurations, not dates.
+
+Derived from `files/log/demo/trendfollowing_reports.txt` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/BootstrapSimulationDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/BootstrapSimulationDemo-chart-01.png)
+
 ## Downloadable evidence
 
-[Download BootstrapSimulationDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/BootstrapSimulationDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download BootstrapSimulationDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/BootstrapSimulationDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/log/demo/trendfollowing_reports.txt` | 1116 |
+| `files/derived-charts/charts.json` | 514 |
+| `files/derived-charts/derived-01.csv` | 805 |
+| `files/derived-charts/derived-01.png` | 81931 |
 
 ## Interpreting the result
 

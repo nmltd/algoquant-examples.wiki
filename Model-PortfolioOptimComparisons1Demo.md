@@ -52,7 +52,7 @@ are separate models, not interchangeable solver settings.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |
@@ -124,9 +124,25 @@ tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algo
 Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
 ```
 
+## Charts from this run
+
+### Optimizer allocation vectors
+
+Input asset-column indices; weights are fractions, not monetary P/L. Printed precision is retained.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo-chart-01.png)
+
 ## Downloadable evidence
 
-[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download PortfolioOptimComparisons1Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons1Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 497 |
+| `files/derived-charts/derived-01.csv` | 379 |
+| `files/derived-charts/derived-01.png` | 58276 |
 
 ## Interpreting the result
 

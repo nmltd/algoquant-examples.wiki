@@ -6,7 +6,7 @@ Explore quantitative models, their original research, measured demo outputs and 
 <a id="model-demo-results"></a>
 ## Quantitative model demo results
 
-Run [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151), generated 2026-10-18 09:18 UTC. Source: `355aa9242fc2a247b256aecc8406cbb409aa5ff3`.
+Run [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151), generated 2026-10-18 09:54 UTC. Source: `355aa9242fc2a247b256aecc8406cbb409aa5ff3`.
 
 This run attempted **41 runnable demos**; **7 support classes** have no main entry point.
 
@@ -21,7 +21,9 @@ Technical demos use documented synthetic `--quick` inputs. Other demos use their
 
 A completed main is an execution observation, not proof of model validity or investment performance. Timeout/failed runs can contain partial outputs; these are labelled and must not be treated as completed backtests. Generated random inputs may be unseeded, and provider data/caches can change.
 
-[Permanent raw outputs and charts](https://github.com/nmltd/algoquant-examples/releases/tag/model-tutorials-run-39114360151) · [Model literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md)
+[Permanent raw outputs and charts](https://github.com/nmltd/algoquant-examples/releases/tag/model-tutorial-charts-run-39114360151) · [Model literature guide](https://github.com/nmltd/algoquant-examples/blob/355aa9242fc2a247b256aecc8406cbb409aa5ff3/docs/model-literature.md)
+
+Charts derived from recorded CSV/log data using generator commit `169cc2751e1afd0ab122425aea91900b084b1bb9`. Each derived figure includes a source file reference, source checksum and downloadable plotted data. No simulations were rerun to generate these figures.
 
 | Demo tutorial | Status | Seconds | Data mode |
 | --- | --- | ---: | --- |

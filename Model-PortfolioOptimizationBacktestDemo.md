@@ -40,7 +40,7 @@ and turnover conventions belong to the simulation, not the static mean–varianc
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -202,9 +202,75 @@ tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algo
 Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
 ```
 
+## Charts from this run
+
+### Reported performance statistics — part 1
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-01.png)
+
+### Reported performance statistics — part 2
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-02.png)
+
+### Reported performance statistics — part 3
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-03.png)
+
+### Reported performance statistics — part 4
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-04.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-04.png)
+
+### Reported performance statistics — part 5
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-05.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-05.png)
+
+### Printed daily account series
+
+Uses only the values actually printed; a flat zero series remains flat and is not evidence of profitable trading.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-derived-06.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 6](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo-chart-06.png)
+
 ## Downloadable evidence
 
-[Download PortfolioOptimizationBacktestDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimizationBacktestDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download PortfolioOptimizationBacktestDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimizationBacktestDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 3171 |
+| `files/derived-charts/derived-01.csv` | 636 |
+| `files/derived-charts/derived-01.png` | 128759 |
+| `files/derived-charts/derived-02.csv` | 868 |
+| `files/derived-charts/derived-02.png` | 134381 |
+| `files/derived-charts/derived-03.csv` | 912 |
+| `files/derived-charts/derived-03.png` | 136518 |
+| `files/derived-charts/derived-04.csv` | 760 |
+| `files/derived-charts/derived-04.png` | 138632 |
+| `files/derived-charts/derived-05.csv` | 594 |
+| `files/derived-charts/derived-05.png` | 107143 |
+| `files/derived-charts/derived-06.csv` | 16691 |
+| `files/derived-charts/derived-06.png` | 67418 |
 
 ## Interpreting the result
 

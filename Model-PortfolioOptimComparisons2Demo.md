@@ -43,7 +43,7 @@ embedded in main; results depend on the branch and its data coverage.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -207,17 +207,225 @@ java.lang.IllegalArgumentException: The ending index must not be smaller than th
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons2Demo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-01.png)
 
-![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons2Demo-chart-02.png)
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-02.png)
 
-![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons2Demo-chart-03.png)
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-03.png)
 
-![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons2Demo-chart-04.png)
+![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-04.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=equal
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.actual.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-05.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=markowitz-corvalan
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.actual.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 6](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-06.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=equal
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 7](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-07.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=plugin-markowitz
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-04.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 8](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-08.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=sample-mean-equal-cor
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-05.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 9](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-09.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=equal-mean-shrank-cov
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-06.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 10](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-10.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=sample-mean-shrank-cov/markowitz
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-07.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 11](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-11.png)
+
+### weights allocation — rebalance=P6M, window=P6M, riskAverse=10000.0, shrinkage=0.5, algorithm=markowitz-corvalan
+
+Asset order follows CSV columns; each panel is one rebalance observation.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-08.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 12](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-12.png)
+
+### Recorded executions/trades — part 1
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-09.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 13](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-13.png)
+
+### Recorded executions/trades — part 2
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-10.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 14](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-14.png)
+
+### Recorded executions/trades — part 3
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-11.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 15](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-15.png)
+
+### Recorded executions/trades — part 4
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-12.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 16](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-16.png)
+
+### Recorded executions/trades — part 5
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.executions.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-13.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 17](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-17.png)
+
+### CSV performance statistics (panel set 1)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-14.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 18](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-18.png)
+
+### CSV performance statistics (panel set 2)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-15.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 19](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-19.png)
+
+### CSV performance statistics (panel set 3)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-16.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 20](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-20.png)
+
+### CSV performance statistics (panel set 4)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-17.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 21](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-21.png)
+
+### CSV performance statistics (panel set 5)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-18.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 22](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-22.png)
+
+### CSV performance statistics (panel set 6)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-19.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 23](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-23.png)
+
+### Reported P/L history — part 1
+
+Source dates and raw P/L values are preserved; this is not reconstructed NAV or percentage return.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.profit.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-20.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 24](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-24.png)
+
+### Reported P/L history — part 2
+
+Source dates and raw P/L values are preserved; this is not reconstructed NAV or percentage return.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.profit.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-21.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 25](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-25.png)
+
+### Recorded executions/trades — part 1
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-22.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 26](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-26.png)
+
+### Recorded executions/trades — part 2
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-23.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 27](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-27.png)
+
+### Recorded executions/trades — part 3
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-24.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 28](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-28.png)
+
+### Recorded executions/trades — part 4
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-25.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 29](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-29.png)
+
+### Recorded executions/trades — part 5
+
+Observations are recorded events in file order, not a continuous market-price series; quantities are not signed exposure.
+
+Derived from `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-derived-26.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 30](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo-chart-30.png)
 
 ## Downloadable evidence
 
-[Download PortfolioOptimComparisons2Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/PortfolioOptimComparisons2Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download PortfolioOptimComparisons2Demo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/PortfolioOptimComparisons2Demo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -231,6 +439,59 @@ java.lang.IllegalArgumentException: The ending index must not be smaller than th
 | `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.measures.csv` | 38958 |
 | `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.profit.csv` | 65723 |
 | `files/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.trades.csv` | 5724 |
+| `files/derived-charts/charts.json` | 15519 |
+| `files/derived-charts/derived-01.csv` | 2600 |
+| `files/derived-charts/derived-01.png` | 106723 |
+| `files/derived-charts/derived-02.csv` | 1770 |
+| `files/derived-charts/derived-02.png` | 106853 |
+| `files/derived-charts/derived-03.csv` | 2602 |
+| `files/derived-charts/derived-03.png` | 106723 |
+| `files/derived-charts/derived-04.csv` | 1770 |
+| `files/derived-charts/derived-04.png` | 109211 |
+| `files/derived-charts/derived-05.csv` | 1770 |
+| `files/derived-charts/derived-05.png` | 108809 |
+| `files/derived-charts/derived-06.csv` | 1770 |
+| `files/derived-charts/derived-06.png` | 109063 |
+| `files/derived-charts/derived-07.csv` | 1770 |
+| `files/derived-charts/derived-07.png` | 108988 |
+| `files/derived-charts/derived-08.csv` | 1770 |
+| `files/derived-charts/derived-08.png` | 106853 |
+| `files/derived-charts/derived-09.csv` | 1808 |
+| `files/derived-charts/derived-09.png` | 180893 |
+| `files/derived-charts/derived-10.csv` | 1327 |
+| `files/derived-charts/derived-10.png` | 177969 |
+| `files/derived-charts/derived-11.csv` | 1263 |
+| `files/derived-charts/derived-11.png` | 179162 |
+| `files/derived-charts/derived-12.csv` | 1240 |
+| `files/derived-charts/derived-12.png` | 178455 |
+| `files/derived-charts/derived-13.csv` | 414 |
+| `files/derived-charts/derived-13.png` | 80434 |
+| `files/derived-charts/derived-14.csv` | 4051 |
+| `files/derived-charts/derived-14.png` | 131454 |
+| `files/derived-charts/derived-15.csv` | 4625 |
+| `files/derived-charts/derived-15.png` | 145376 |
+| `files/derived-charts/derived-16.csv` | 4718 |
+| `files/derived-charts/derived-16.png` | 145741 |
+| `files/derived-charts/derived-17.csv` | 4282 |
+| `files/derived-charts/derived-17.png` | 153777 |
+| `files/derived-charts/derived-18.csv` | 4331 |
+| `files/derived-charts/derived-18.png` | 150285 |
+| `files/derived-charts/derived-19.csv` | 2024 |
+| `files/derived-charts/derived-19.png` | 106112 |
+| `files/derived-charts/derived-20.csv` | 52810 |
+| `files/derived-charts/derived-20.png` | 192018 |
+| `files/derived-charts/derived-21.csv` | 30411 |
+| `files/derived-charts/derived-21.png` | 122386 |
+| `files/derived-charts/derived-22.csv` | 1411 |
+| `files/derived-charts/derived-22.png` | 189783 |
+| `files/derived-charts/derived-23.csv` | 1068 |
+| `files/derived-charts/derived-23.png` | 182067 |
+| `files/derived-charts/derived-24.csv` | 1017 |
+| `files/derived-charts/derived-24.png` | 181488 |
+| `files/derived-charts/derived-25.csv` | 1020 |
+| `files/derived-charts/derived-25.png` | 180522 |
+| `files/derived-charts/derived-26.csv` | 355 |
+| `files/derived-charts/derived-26.png` | 85937 |
 
 ## Interpreting the result
 

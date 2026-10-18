@@ -42,7 +42,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -75,15 +75,26 @@ Total	0.007699999958276749	-0.03951925241682456	-0.10586090127636309
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MRModelFixedGridDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MRModelFixedGridDemo-chart-01.png)
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MRModelFixedGridDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MRModelFixedGridDemo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download MRModelFixedGridDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MRModelFixedGridDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download MRModelFixedGridDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MRModelFixedGridDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/charts/chart-01.png` | 84669 |
+| `files/derived-charts/charts.json` | 521 |
+| `files/derived-charts/derived-01.csv` | 316 |
+| `files/derived-charts/derived-01.png` | 89163 |
 
 ## Interpreting the result
 

@@ -43,7 +43,7 @@ information-ratio returns with ABSOLUTE Omega inputs, so their scales differ.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -140,15 +140,26 @@ Total	535054.9818115234	0.1346872184414231	0.7065118708444367	3.5202119523387583
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Dai2011LongOnlyDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Dai2011LongOnlyDemo-chart-01.png)
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Dai2011LongOnlyDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Dai2011LongOnlyDemo-chart-02.png)
 
 ## Downloadable evidence
 
-[Download Dai2011LongOnlyDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Dai2011LongOnlyDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Dai2011LongOnlyDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Dai2011LongOnlyDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/charts/chart-01.png` | 198300 |
+| `files/derived-charts/charts.json` | 521 |
+| `files/derived-charts/derived-01.csv` | 399 |
+| `files/derived-charts/derived-01.png` | 87386 |
 
 ## Interpreting the result
 

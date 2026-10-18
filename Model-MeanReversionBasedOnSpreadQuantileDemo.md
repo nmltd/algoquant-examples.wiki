@@ -42,7 +42,7 @@ assumptions determine the resulting backtest.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -181,15 +181,36 @@ Total	20.36886978149414	17.165154232006056	Infinity	60.0
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-chart-01.png)
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-chart-02.png)
+
+### Fitted distribution parameters
+
+Parameter axes are separate. Record order is preserved; estimated parameters are not investment performance.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo-chart-03.png)
 
 ## Downloadable evidence
 
-[Download MeanReversionBasedOnSpreadQuantileDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download MeanReversionBasedOnSpreadQuantileDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/MeanReversionBasedOnSpreadQuantileDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/charts/chart-01.png` | 142382 |
+| `files/derived-charts/charts.json` | 1026 |
+| `files/derived-charts/derived-01.csv` | 401 |
+| `files/derived-charts/derived-01.png` | 89065 |
+| `files/derived-charts/derived-02.csv` | 11772 |
+| `files/derived-charts/derived-02.png` | 56857 |
 
 ## Interpreting the result
 

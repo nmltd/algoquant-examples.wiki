@@ -44,7 +44,7 @@ different statistical model.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -174,15 +174,36 @@ Total	-5.422130584716797	-0.35210132283435414	-0.616181305812994	182.0
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo2-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2-chart-01.png)
+
+### Reported performance statistics
+
+Products and aggregate shown exactly as reported; P/L is monetary, not percent. Currency conventions belong to the demo.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2-chart-02.png)
+
+### Fitted distribution parameters
+
+Parameter axes are separate. Record order is preserved; estimated parameters are not investment performance.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2-chart-03.png)
 
 ## Downloadable evidence
 
-[Download Elliott2005StrategyDemo2.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Elliott2005StrategyDemo2.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Elliott2005StrategyDemo2.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Elliott2005StrategyDemo2.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/charts/chart-01.png` | 185481 |
+| `files/derived-charts/charts.json` | 1026 |
+| `files/derived-charts/derived-01.csv` | 537 |
+| `files/derived-charts/derived-01.png` | 92655 |
+| `files/derived-charts/derived-02.csv` | 48730 |
+| `files/derived-charts/derived-02.png` | 61934 |
 
 ## Interpreting the result
 

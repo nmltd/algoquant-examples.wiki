@@ -46,7 +46,7 @@ interval are not holdout validation.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -185,19 +185,27 @@ Total	29.477018838748336	142.19936251305413	0.341080253367501	2.5542963701326094
 
 ## Charts from this run
 
-![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo-chart-01.png)
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-01.png)
 
-![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo-chart-02.png)
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-02.png)
 
-![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo-chart-03.png)
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-03.png)
 
-![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo-chart-04.png)
+![Chart 4](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-04.png)
 
-![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo-chart-05.png)
+![Chart 5](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-05.png)
+
+### Reported performance statistics
+
+H=1,21,…,201 observations, matching the source parameter sweep; in-sample sensitivity, not holdout performance.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 6](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo-chart-06.png)
 
 ## Downloadable evidence
 
-[Download Infantino2010ParamAnalysisDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Infantino2010ParamAnalysisDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Infantino2010ParamAnalysisDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Infantino2010ParamAnalysisDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
@@ -206,6 +214,9 @@ Total	29.477018838748336	142.19936251305413	0.341080253367501	2.5542963701326094
 | `files/charts/chart-03.png` | 75842 |
 | `files/charts/chart-04.png` | 75398 |
 | `files/charts/chart-05.png` | 55177 |
+| `files/derived-charts/charts.json` | 517 |
+| `files/derived-charts/derived-01.csv` | 2447 |
+| `files/derived-charts/derived-01.png` | 140185 |
 
 ## Interpreting the result
 

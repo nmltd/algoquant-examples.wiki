@@ -42,7 +42,7 @@ the CSV exporters.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -167,14 +167,37 @@ optimal eta = 1.400000
 optimal eta = 4.700000
 ```
 
+## Charts from this run
+
+### CSV performance statistics (panel set 1)
+
+One axis per measure; raw units and report definitions retained. Empty Product selects aggregate account rows.
+
+Derived from `files/log/lai2010NPEBModelDemo-performance.20080101-20130101.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Lai2010NPEBModelDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Lai2010NPEBModelDemo-chart-01.png)
+
+### Reported P/L history
+
+Source dates and raw P/L values are preserved; this is not reconstructed NAV or percentage return.
+
+Derived from `files/log/lai2010NPEBModelDemo-pnl.20080101-20130101.csv` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Lai2010NPEBModelDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Lai2010NPEBModelDemo-chart-02.png)
+
 ## Downloadable evidence
 
-[Download Lai2010NPEBModelDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/Lai2010NPEBModelDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download Lai2010NPEBModelDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/Lai2010NPEBModelDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
 
 | Export | Bytes |
 | --- | ---: |
 | `files/log/lai2010NPEBModelDemo-performance.20080101-20130101.csv` | 676 |
 | `files/log/lai2010NPEBModelDemo-pnl.20080101-20130101.csv` | 157794 |
+| `files/derived-charts/charts.json` | 1105 |
+| `files/derived-charts/derived-01.csv` | 234 |
+| `files/derived-charts/derived-01.png` | 112987 |
+| `files/derived-charts/derived-02.csv` | 365964 |
+| `files/derived-charts/derived-02.png` | 221383 |
 
 ## Interpreting the result
 

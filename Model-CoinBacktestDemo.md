@@ -40,7 +40,7 @@ comparisons.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |
@@ -104,7 +104,11 @@ Caused by: java.time.DateTimeException: Unable to obtain LocalTime from Temporal
 
 ## Downloadable evidence
 
-[Download CoinBacktestDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/CoinBacktestDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download CoinBacktestDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/CoinBacktestDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 3 |
 
 ## Interpreting the result
 

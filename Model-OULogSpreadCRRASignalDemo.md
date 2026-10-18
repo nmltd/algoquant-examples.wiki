@@ -47,7 +47,7 @@ provenance of the Jurek-named class.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:18 UTC |
+| UTC publication | 2026-10-18 09:54 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -184,9 +184,45 @@ gamma = 50.000000, number of sims = 10000, min Sharpe = 0.589, mean Sharpe = 2.2
 gamma = 10000.000000, number of sims = 10000, min Sharpe = 7.209, mean Sharpe = 73.363, max Sharpe = 798.734
 ```
 
+## Charts from this run
+
+### OU diagnostic path 1
+
+Generated-path diagnostics; fixed-W sizing in the source is retained. These are printed observations, not a reconstructed self-financing backtest.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-01.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 1](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-01.png)
+
+### OU diagnostic path 2
+
+Generated-path diagnostics; fixed-W sizing in the source is retained. These are printed observations, not a reconstructed self-financing backtest.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-02.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 2](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-02.png)
+
+### Reported Monte Carlo Sharpe summary
+
+Uses printed Monte Carlo summaries and the demo’s Sharpe convention; not independently annualized or validated.
+
+Derived from `stdout.log` using the precision available in that file. [Download plotted data](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-derived-03.csv). Undefined or malformed cells are omitted, never replaced by zero.
+
+![Chart 3](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo-chart-03.png)
+
 ## Downloadable evidence
 
-[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorials-run-39114360151/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+[Download OULogSpreadCRRASignalDemo.zip](https://github.com/nmltd/algoquant-examples/releases/download/model-tutorial-charts-run-39114360151/OULogSpreadCRRASignalDemo.zip) contains stdout, stderr, the execution record, checksums and any exported CSV/chart files.
+
+| Export | Bytes |
+| --- | ---: |
+| `files/derived-charts/charts.json` | 1587 |
+| `files/derived-charts/derived-01.csv` | 26293 |
+| `files/derived-charts/derived-01.png` | 180001 |
+| `files/derived-charts/derived-02.csv` | 26130 |
+| `files/derived-charts/derived-02.png` | 169750 |
+| `files/derived-charts/derived-03.csv` | 675 |
+| `files/derived-charts/derived-03.png` | 110744 |
 
 ## Interpreting the result
 
