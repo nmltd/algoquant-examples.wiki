@@ -1,9 +1,10 @@
-# AlgoQuant model tutorials
+# AlgoQuant quantitative model tutorials
 
-Explore the models, their original research, measured demo outputs and reproduction steps. Each tutorial distinguishes the publication from the Java adaptation and records whether its calculation completed. Data sources vary by demo; read the data mode on each page.
+Explore quantitative models, their original research, measured demo outputs and reproduction steps. Each tutorial distinguishes the publication from the Java adaptation and records whether its calculation completed. Data sources vary by demo; read the data mode on each page.
 
 <!-- MODEL_RESULTS_START -->
-## Model demo results
+<a id="model-demo-results"></a>
+## Quantitative model demo results
 
 Run [39114360151](https://github.com/nmltd/algoquant-examples/actions/runs/39114360151), generated 2026-10-18 09:18 UTC. Source: `355aa9242fc2a247b256aecc8406cbb409aa5ff3`.
 

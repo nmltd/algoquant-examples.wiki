@@ -11,4 +11,4 @@
 - [[Data-and-methodology]]
 - [[Reproduce-the-results]]
 
-- [Model demo results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results)
+- [Quantitative model demo results](https://github.com/nmltd/algoquant-examples/wiki/Home#model-demo-results)
