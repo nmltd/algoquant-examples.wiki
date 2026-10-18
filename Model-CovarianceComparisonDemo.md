@@ -9,17 +9,8 @@ Compares covariance calculations for the data assembled in main. Keep the observ
 assets orientation consistent across estimators; covariance estimates are inputs to
 portfolio optimization, not strategy performance measures.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 This example compares estimators; it does not define a stand-alone trading model. Covariance
@@ -33,7 +24,7 @@ numerical difference.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

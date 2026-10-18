@@ -9,24 +9,13 @@ The fast and slow lags count price observations (daily bars in this example).
 Prices are synthetic by default; pass `--live` for Yahoo history and
 `--charts` for a desktop chart. The report is written to the console.
 
-
-
 **Using this example.**
 Shows another explicit SMA2 simulator setup; compare its configured measures and currency
 assumptions with SMA2Demo010. The built-in strategy uses fixed unit positions, and lag
 lengths count observations rather than elapsed calendar days.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The signal compares a fast and a slow arithmetic mean of prices. A fast mean above or below
@@ -40,7 +29,7 @@ trailing windows; that procedure is separate from the crossover formula.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |

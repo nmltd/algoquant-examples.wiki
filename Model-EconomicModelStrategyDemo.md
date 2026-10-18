@@ -6,28 +6,16 @@
 
 A demo on running a fundamental factor model trading strategy.
 
-
-
-
 **Using this example.**
 Builds a FactorStrategy using economic factors and a rolling data window, then schedules
 rebalancing and registers account measures. This example needs the configured
 Compustat/filesystem or SQL data source; public Yahoo prices alone do not supply its factor
 data. Keep calibration data earlier than the trade decisions when changing windows.
 
-
-
-
-
-
 **Model and publication.**
 Fama–French is background for the market/size/value factor vocabulary. The linked author
 documentation defines SMB and HML; this application is not a reproduction of the original
 stock-and-bond empirical study.
-
-
-
-
 
 **Implementation in this tutorial.**
 FactorExcessBenchmark, FactorSMB and FactorHML feed EconomicFactorModel, which estimates
@@ -42,7 +30,7 @@ code’s factor implementations, universe and optimizer choices define this expe
 | --- | --- |
 | Status | resource-limit |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

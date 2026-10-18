@@ -6,27 +6,15 @@
 
 Compares the fitted model with the real model.
 
-
-
-
 **Using this example.**
 Generates observations from a configured Knight-Satchell-Tran model and fits its parameters
 by maximum likelihood. Compare fitted and generating parameters to understand the estimator;
 finite samples and random draws affect the result.
 
-
-
-
-
-
 **Model and publication.**
 The original model concerns asymmetric upward and downward returns. The publication identity
 was verified, but its full text was unavailable; distributional and estimator details below
 follow the code/API, not an asserted paper reproduction.
-
-
-
-
 
 **Implementation in this tutorial.**
 Generate N=100 returns from KnightSatchellTran1995, fit them with
@@ -41,7 +29,7 @@ without a funded trading account.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

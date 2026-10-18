@@ -8,27 +8,15 @@ Demonstrates Acar's framework of a trend following strategy. We first fit the
 Acar's model with some real price data. Then we compute the properties of the
 model, e.g., the expected P&L for playing the GMA(1, 2) strategy.
 
-
-
-
 **Using this example.**
 Loads Yahoo prices, fits a Knight-Satchell-Tran model and evaluates GMA(1,2) trend-following
 properties. The output describes the fitted model; it is not automatically the return of a
 fully invested trading account.
 
-
-
-
-
-
 **Model and publication.**
 Knight–Satchell–Tran is the fitted return-model reference. Acar–Satchell is related moving-
 average analysis, not a claim that its switching-Gaussian derivation is identical to this
 GMA12 implementation; both originals were unavailable in full during this audit.
-
-
-
-
 
 **Implementation in this tutorial.**
 Convert Yahoo adjusted closes to log returns, call KnightSatchellTran1995MLE.fitModel, then
@@ -42,7 +30,7 @@ establish stable out-of-sample trend profitability.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

@@ -9,17 +9,8 @@ Builds a Markowitz allocation from Yahoo history and the risk parameter in main.
 ordering in the return matrix must match the products associated with the resulting weights.
 The optimizer computes weights; converting them to executable trades is a separate step.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Trades off expected return against covariance-based portfolio risk. The historical optimizer
@@ -33,7 +24,7 @@ program.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -168,6 +159,21 @@ Product	Profit Loss	Commission	Information Ratio For Periods	Max Drawdown Percen
 0321.HK	-672165.6350004426	59117.05756295586	-0.003126493405660961	0.9829640241287784	22.0
 0483.HK	3109914.369640106	75876.7880696143	0.7829449030080462	0.38789552511629116	22.0
 Total	2508332.710354289	188432.62464336268	0.6990067798952058	0.5790959614498701	88.0
+```
+
+**Execution caveat:** Main returned, but the log contains exceptions, failed operations or undefined values. This records process completion only; inspect the diagnostic below before treating any output as a valid backtest.
+
+## Diagnostic and prerequisites
+
+```text
+java.lang.RuntimeException: failed to compute optimal weights
+Caused by: java.lang.IllegalArgumentException: dimension of less-than inequalities does not match that of the objective function
+java.lang.RuntimeException: failed to compute optimal weights
+Caused by: java.lang.IllegalArgumentException: dimension of less-than inequalities does not match that of the objective function
+java.lang.RuntimeException: failed to compute optimal weights
+Caused by: java.lang.IllegalArgumentException: dimension of less-than inequalities does not match that of the objective function
+java.lang.RuntimeException: failed to compute optimal weights
+Caused by: java.lang.IllegalArgumentException: dimension of less-than inequalities does not match that of the objective function
 ```
 
 ## Downloadable evidence

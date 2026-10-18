@@ -7,25 +7,13 @@
 This demo shows the performance/speed of running our implementation of
 Markowitz algorithm on a large pool of assets, e.g., N = 10000.
 
-
-
-
 **Using this example.**
 Benchmarks Markowitz optimization on a large generated asset universe. Increase the asset
 count only after checking memory and solver runtime; this demonstrates numerical scaling,
 not historical investment performance.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Benchmarks the optimizer on generated high-dimensional inputs. Its asset count exercises
@@ -38,7 +26,7 @@ nothing about out-of-sample returns.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

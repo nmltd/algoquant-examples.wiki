@@ -9,17 +9,8 @@ Runs a fixed-grid mean-reversion basket using local SGX SiMSCI and NK tick cache
 instruments and basket coefficient must be interpreted with their product and currency
 conventions; the result is not a normalized portfolio return.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 This fixed-grid adaptation supplies SGX futures tick caches instead of the FX caches used by
@@ -37,7 +28,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

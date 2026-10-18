@@ -9,17 +9,8 @@ Runs a ranged mean-reversion model on local GainCapital FX prices. A range param
 expressed in spread/price units; the basket coefficients and lot scale control the traded
 quantities.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The ranged variant is demonstrated on the configured basket in main; read the basket
@@ -37,7 +28,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

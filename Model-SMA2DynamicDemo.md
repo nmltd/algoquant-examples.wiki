@@ -11,25 +11,14 @@ The strategy periodically recalibrates using a trailing data window.
 Defaults to synthetic data; `--live` enables Yahoo downloads.
 Performance, execution and trade CSV files are written by SimulationResultsExporter.
 
-
-
 **Using this example.**
 Separates trailing-window calibration from subsequent strategy execution and exports results
 for multiple parameter combinations. Use --quick for the smaller example configuration.
 Repeated calibration requires fresh strategy state; report rows belong to their own
 parameter set and should not be concatenated into one account.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The signal compares a fast and a slow arithmetic mean of prices. A fast mean above or below
@@ -43,7 +32,7 @@ trailing windows; that procedure is separate from the crossover formula.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |

@@ -7,25 +7,13 @@
 Backtests a particular optimizer to see its performance over time using
 historical data.
 
-
-
-
 **Using this example.**
 Evaluates a portfolio optimizer over historical windows rather than computing one static
 allocation. Read the configured estimation, rebalancing and simulation periods together.
 Training inputs must be available before the corresponding rebalance decision.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 A rolling backtest separates estimated weights from realized returns after rebalancing. Follow
@@ -38,7 +26,7 @@ and turnover conventions belong to the simulation, not the static mean–varianc
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -173,6 +161,31 @@ The automated run uses `scripts/ModelDemoRunner.java` to initialize the external
 2016-12-29: 0.0
 2016-12-30: 0.0
 
+```
+
+**Execution caveat:** Main returned, but the log contains exceptions, failed operations or undefined values. This records process completion only; inspect the diagnostic below before treating any output as a valid backtest.
+
+## Diagnostic and prerequisites
+
+```text
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
+tech.nmfin.algoquant.model.portfoliooptimization.AlgorithmFailureException: algorithm 'SOCPOptimizationAlgorithm' failed; reason: failed to compute the optimal weights: sorry, best effort fails; the problem is probably ill-defined: 
+Caused by: java.lang.Exception: sorry, best effort fails; the problem is probably ill-defined: 
 ```
 
 ## Downloadable evidence

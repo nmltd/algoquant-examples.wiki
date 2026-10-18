@@ -7,25 +7,14 @@
 Demonstrates how to set up the simulator to simulate the tutorial strategy,
 `TutorialStrategy`.
 
-
-
 **Using this example.**
 End-to-end wiring for TutorialStrategy: Yahoo history is sampled monthly, wrapped in
 OrderBookCaches and passed to SimpleSimulatorBuilder. Initial capital is set to the first
 sampled price, while the strategy still targets one unit. Registered yearly measures use
 annual return periods even though the strategy receives monthly observations.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 This is an event-handling lesson rather than a published econometric model. Price direction
@@ -38,7 +27,7 @@ See TutorialStrategy for equal-price behavior and the companion demo for monthly
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

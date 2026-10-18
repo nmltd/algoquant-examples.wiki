@@ -16,26 +16,14 @@ The simulated returns are from beta distribution and are correlated so the
 regular smart beta algorithms don't exhibit usual behaviors when uncorrelated
 normal distributions are assumed.
 
-
-
-
 **Using this example.**
 Feeds the same generated return matrix to several optimizer implementations to compare their
 weights. Rows are observations and columns are assets; keep this order when wrapping a
 result in PortfolioWeights. This is a numerical comparison without a transaction-cost or
 execution simulation.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Compares multiple optimizer families on one synthetic return matrix. Black–Litterman combines
@@ -50,7 +38,7 @@ are separate models, not interchangeable solver settings.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

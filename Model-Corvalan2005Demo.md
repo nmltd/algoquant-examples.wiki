@@ -17,28 +17,16 @@ weights, \(\Delta \sigma, \Delta R\) are the relaxation tolerance parameters,
 and \(D(w)\) is a defined measure for portfolio diversification
 (`DiversificationMeasure`).
 
-
-
-
 **Using this example.**
 Applies portfolio diversification with return and volatility relaxation around an optimized
 portfolio. The Yahoo sample supplies estimation data; tolerance parameters alter the
 feasible portfolio set. The reported weights are allocations, not share quantities or
 realized backtest returns.
 
-
-
-
-
-
 **Model and publication.**
 Corvalán proposes two stages: find a mean–variance reference portfolio, then improve
 diversification while allowing a neighborhood of return/risk deviations. The paper discusses
 multiple diversification measures.
-
-
-
-
 
 **Implementation in this tutorial.**
 Corvalan2005 in this example exposes the relaxation settings and chosen diversification
@@ -53,7 +41,7 @@ account-performance report.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

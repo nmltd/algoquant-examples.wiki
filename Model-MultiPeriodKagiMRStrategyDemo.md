@@ -9,18 +9,9 @@ Runs MultiPeriodKagiMRStrategySim using MRSimParamSP500 and inspects the resulti
 analysis and performance report. Basket construction and subsequent trading are separate
 stages; review their data windows before adapting the example.
 
-
-
-
-
-
 **Model and publication.**
 Sparse mean-reverting portfolio construction motivates the basket search. The paper’s
 predictability criterion is not itself a trading return.
-
-
-
-
 
 **Implementation in this tutorial.**
 MultiPeriodKagiMRStrategySim repeatedly combines selection and trading according to
@@ -34,7 +25,7 @@ trade dates to avoid future information.
 | --- | --- |
 | Status | timeout |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | -15 |

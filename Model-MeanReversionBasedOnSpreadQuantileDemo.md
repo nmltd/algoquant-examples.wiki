@@ -6,27 +6,15 @@
 
 Runs a Elliott mean reversion strategy, coded up using a template.
 
-
-
-
 **Using this example.**
 Chooses MeanReversionBasedOnSpreadQuantile as the customization of an Elliott2005Strategy
 inside a Yahoo simulation template. Quantile thresholds apply to the modeled spread, not
 each individual stock price. The report and chart reflect the template settings.
 
-
-
-
-
-
 **Model and publication.**
 This is an Elliott-style spread strategy with a quantile-based customization. Quantile entry
 and exit rules are application choices, not a claim to reproduce the publication’s full
 estimator.
-
-
-
-
 
 **Implementation in this tutorial.**
 MeanReversionBasedOnSpreadQuantile chooses thresholds from the configured spread distribution
@@ -40,7 +28,7 @@ assumptions determine the resulting backtest.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

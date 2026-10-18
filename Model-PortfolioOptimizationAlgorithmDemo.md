@@ -7,26 +7,14 @@
 Shows how to compute the asset weights using a portfolio optimization
 algorithm.
 
-
-
-
 **Using this example.**
 Calls getOptimalWeights on a returns matrix, then applies TopNOptimizationAlgorithm and
 associates the vector with products using PortfolioWeights. Rows are observations and
 columns are products. The zero initial vector and null optional arguments shown here belong
 to this optimizer configuration; check the concrete algorithm contract before reusing them.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Builds a composable Lai2010OptimizationAlgorithm with a long-only/shrunk-mean optimizer,
@@ -39,7 +27,7 @@ The selected components and post-processing define an adaptation, not a paper re
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

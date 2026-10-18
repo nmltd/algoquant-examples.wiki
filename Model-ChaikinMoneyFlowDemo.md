@@ -12,25 +12,13 @@ It targets zero otherwise.
 Prices are synthetic by default; use `--live` for Yahoo history and
 `--charts` for a desktop indicator chart. The report goes to the console.
 
-
-
-
 **Using this example.**
 Uses an OHLCV indicator to choose a target position and submits the difference from the
 filled position. Quantity is in signed product units, not dollars. DemoSupport controls the
 default synthetic inputs and optional live data and charts.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 Chaikin money flow compares accumulated money-flow volume with total volume over a rolling
@@ -43,7 +31,7 @@ implemented rule above rather than assuming a textbook divergence interpretation
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |

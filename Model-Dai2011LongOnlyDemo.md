@@ -6,26 +6,15 @@
 
 Demonstrates the Dai's optimal trend following trading strategy.
 
-
-
 **Using this example.**
 Constructs Dai2011LongOnly, supplies Yahoo order books and initial capital, then runs the
 simulator and reads its PerformanceReport. The plotter opens a desktop chart. Inspect the
 model parameters and trade sizing independently of the initial cash balance.
 
-
-
-
-
-
 **Model and publication.**
 The paper models bull/bear drift as an unobserved Markov state. A filtered bull probability
 drives entry and exit boundaries for a transaction-cost-aware stopping problem. The package’s
 2011 label differs from the linked 2010 journal publication.
-
-
-
-
 
 **Implementation in this tutorial.**
 Dai2011LongOnly adapts the idea with a three-year burn-in, yearly recalibration, a
@@ -40,7 +29,7 @@ information-ratio returns with ABSOLUTE Omega inputs, so their scales differ.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

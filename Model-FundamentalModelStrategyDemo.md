@@ -6,28 +6,16 @@
 
 A demo on running a fundamental factor model trading strategy.
 
-
-
-
 **Using this example.**
 Builds a fundamental-factor portfolio using configured accounting, return and benchmark
 datasets. Relative and configured paths must resolve to compatible Compustat data; these
 inputs are distinct from public price downloads. Rebalance frequency and trailing estimation
 windows control when the model can trade.
 
-
-
-
-
-
 **Model and publication.**
 Factor models separate asset characteristics/exposures from returns attributable to common
 drivers. Fama–French is related factor literature, not the source of every characteristic or
 estimation choice used here.
-
-
-
-
 
 **Implementation in this tutorial.**
 The active FundamentalFactorModel uses FactorSize and FactorGrowth with SIMPLE returns. This
@@ -42,7 +30,7 @@ statement as information available earlier.
 | --- | --- |
 | Status | timeout |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | -15 |

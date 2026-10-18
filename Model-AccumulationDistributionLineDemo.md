@@ -13,25 +13,14 @@ the more usual bullish-divergence interpretation.
 Prices are synthetic by default; `--live` downloads Yahoo history.
 Pass `--charts` to plot the ADL; performance measures appear in the console.
 
-
-
 **Using this example.**
 Adapts OHLCV bars to an indicator-driven strategy and sends only the change from current
 position to the target. Order quantities are signed product units; this fixed-unit example
 does not invest all account cash. DemoSupport controls licensing, synthetic data and
 optional live downloads.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 Accumulation/distribution aggregates volume signed by the close’s location within its high-low
@@ -45,7 +34,7 @@ positive expected return.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |

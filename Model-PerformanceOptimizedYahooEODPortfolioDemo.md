@@ -10,17 +10,8 @@ and runs the resulting strategy on Yahoo data. The coefficients normalize object
 different units; their values are not portfolio allocation weights. Optimization and
 evaluation on shared history can overstate expected performance.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 This is an application-level search over weighted performance objectives, not a named single-
@@ -34,7 +25,7 @@ optimizing a backtest statistic can overfit its sample.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -102,6 +93,25 @@ Product	Max Drawdown	Information Ratio For Periods	Profit Loss
 0321.HK	0.0	NaN	0.0
 0483.HK	194.42151196335908	0.21516919414457455	139.28964896919206
 Total	194.42151196335908	0.18291732198476826	139.28964896919206
+```
+
+**Execution caveat:** Main returned, but the log contains exceptions, failed operations or undefined values. This records process completion only; inspect the diagnostic below before treating any output as a valid backtest.
+
+## Diagnostic and prerequisites
+
+```text
+09:14:17.748 [main] INFO  t.n.a.d.h.y.YahooEODCsvZipFileWriter,81 - finished writing ./log/Yahoo/0005.HK.csv.zip
+09:14:26.102 [main] INFO  t.n.a.d.m.p.PerformanceOptimizedYahooEODPortfolioDemo,130 - weights = {0019.HK @ HKEX=0.0, 0483.HK @ HKEX=0.9999999999998817, 0321.HK @ HKEX=1.1847930208946107E-13, 0005.HK @ HKEX=0.0}
+09:14:26.453 [main] INFO  t.n.a.d.m.p.PerformanceOptimizedYahooEODPortfolioDemo,135 - f(x) = 1.773461272818996
+09:14:26.616 [main] INFO  t.n.a.d.m.p.PerformanceOptimizedYahooEODPortfolioDemo,153 - Performance Report:
+Product	Max Drawdown	Information Ratio For Periods	Profit Loss
+0005.HK	0.0	NaN	0.0
+0019.HK	0.0	NaN	0.0
+0321.HK	0.0	NaN	0.0
+0483.HK	194.42151196335908	0.21516919414457455	139.28964896919206
+Total	194.42151196335908	0.18291732198476826	139.28964896919206
+DEMO_RUNNER_MAIN_RETURNED
+DEMO_RUNNER_CHARTS 0
 ```
 
 ## Downloadable evidence

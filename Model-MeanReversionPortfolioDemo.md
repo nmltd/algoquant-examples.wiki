@@ -7,24 +7,13 @@
 Demonstrates how to create a `MeanReversionPortfolio` with different
 grid sizes.
 
-
-
 **Using this example.**
 Combines mean-reversion components with different grid sizes on local GainCapital data.
 Follow each basket and scale into the combined portfolio; adding components changes total
 exposure and does not automatically normalize the allocation.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 This composition combines components with different grid sizes. Read their individual scales
@@ -42,7 +31,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

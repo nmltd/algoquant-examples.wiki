@@ -9,17 +9,8 @@ Builds a mean-reversion grid on local GainCapital FX history. The grid threshold
 price/spread distance, not a number of days. Basket coefficients, strategy scale and lot
 settings determine product exposure; inspect those before interpreting P/L.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The fixed-grid variant uses an estimated mean and a grid distance to update a discrete
@@ -37,7 +28,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

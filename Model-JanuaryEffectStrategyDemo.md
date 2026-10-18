@@ -7,25 +7,14 @@
 Demonstrates how to set up the simulator to simulate the tutorial strategy,
 `JanuaryEffectStrategy`.
 
-
-
 **Using this example.**
 Supplies market data, capital, timing context and measures to the JanuaryEffectStrategy
 example. The strategy trades one unit; initial capital is not an instruction to invest the
 whole account. Inspect the scheduled event dates together with the available price
 observations.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 This is a calendar-rule illustration: schedule daily callbacks, open one unit near year-end
@@ -39,7 +28,7 @@ of a specific empirical publication.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

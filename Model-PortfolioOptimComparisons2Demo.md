@@ -7,26 +7,14 @@
 Compares the different asset allocation algorithms. Prices are from
 historical data.
 
-
-
-
 **Using this example.**
 Compares allocation algorithms on historical price data. Some branches reference local China
 datasets and an absolute Windows Compustat path; choose the intended branch and configure
 those inputs before running. Consistent asset ordering and common estimation periods are
 essential to the comparison.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Compares allocation methods on selected historical/local data. A common estimation window and
@@ -39,7 +27,7 @@ embedded in main; results depend on the branch and its data coverage.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
@@ -174,6 +162,31 @@ java.lang.IllegalArgumentException: lag (1) must be < length of the time series 
 09:12:40.802 [main] INFO  t.n.a.e.r.ValueHistoriesExporter,64 - Saving to /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/PortfolioOptimComparisons2Demo/work/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.computed.weights.csv...
 09:12:40.808 [main] INFO  t.n.a.e.r.ValueHistoriesExporter,64 - Saving to /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/PortfolioOptimComparisons2Demo/work/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.actual.weights.csv...
 09:12:40.812 [main] INFO  t.n.a.e.r.ValueHistoriesExporter,64 - Saving to /home/runner/work/algoquant-examples/algoquant-examples/target/model-results/PortfolioOptimComparisons2Demo/work/log/PortfolioOptimComparisons2Demo.2026.10.18,09.12.40.profit.csv...
+```
+
+**Execution caveat:** Main returned, but the log contains exceptions, failed operations or undefined values. This records process completion only; inspect the diagnostic below before treating any output as a valid backtest.
+
+## Diagnostic and prerequisites
+
+```text
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: lag (1) must be < length of the time series (1)
+java.lang.IllegalArgumentException: lag (1) must be < length of the time series (1)
+java.lang.IllegalArgumentException: lag (1) must be < length of the time series (1)
+java.lang.IllegalArgumentException: lag (1) must be < length of the time series (1)
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: The ending index must not be smaller than the beginning index!
+java.lang.IllegalArgumentException: The ending index must not be smaller than the beginning index!
+java.lang.IllegalArgumentException: The ending index must not be smaller than the beginning index!
+java.lang.IllegalArgumentException: The ending index must not be smaller than the beginning index!
+java.lang.IllegalArgumentException: input caches become empty after filtering
+java.lang.IllegalArgumentException: The ending index must not be smaller than the beginning index!
 ```
 
 ## Charts from this run

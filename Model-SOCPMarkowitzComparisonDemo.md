@@ -13,27 +13,15 @@ The portfolio optimization problem is:
 max r*w-q*w'*Sigma*w
 s.t. sum(w)=1, w_i=1 for i in the black list.
 
-
 We assume that the last index of w is in the black list.
-
-
 
 **Using this example.**
 Compares quadratic and second-order-cone formulations using the same inputs and constraints.
 Numerical solver tolerances can produce different weights; inspect the existing TODO about
 correlated inputs rather than assuming universal agreement.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Compares QP and SOCP representations under the configured constraints and data. Equality of
@@ -46,7 +34,7 @@ existing correlated-input TODO and solver tolerances.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

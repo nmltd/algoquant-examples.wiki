@@ -7,27 +7,16 @@
 Demonstrates another (simpler) way of coding
 `Elliott2005StrategyDemo1` using a template.
 
-
-
 **Using this example.**
 Expresses the Elliott example as a SimTemplateYahooEOD specification instead of assembling
 the simulator directly. SimTemplateUtils.run consumes the overridden strategy, products,
 measures and plotter. Compare this with Elliott2005StrategyDemo1 to learn the two setup
 styles.
 
-
-
-
-
-
 **Model and publication.**
 The linked publication supplies the noisy mean-reverting-spread framework. See
 Elliott2005StrategyDemo1 for the distinction between that framework and the selected
 customization.
-
-
-
-
 
 **Implementation in this tutorial.**
 The same strategy is assembled through SimTemplateYahooEOD overrides and SimTemplateUtils.run.
@@ -41,7 +30,7 @@ different statistical model.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

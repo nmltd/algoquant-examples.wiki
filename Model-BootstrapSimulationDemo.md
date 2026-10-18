@@ -6,26 +6,15 @@
 
 Demonstrates the bootstrap simulation of the Dai's trend following strategy.
 
-
-
 **Using this example.**
 Resamples log returns for the Dai trend-following strategy, reconstructs price paths and
 runs a fresh strategy on each path. The output file under log/demo contains scenario
 reports. Sampled paths are hypothetical and the chosen block lengths and randomization
 affect the distribution.
 
-
-
-
-
-
 **Model and publication.**
 Filtered regime probabilities and trading boundaries are the conceptual basis of the Dai
 strategy. The bootstrap performed here is a separate experiment layered over that strategy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The main uses Dai2011LongShort and reconstructed paths obtained from sampled log returns. Each
@@ -39,7 +28,7 @@ is a new historical observation or a reproduction of the paper’s market test.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

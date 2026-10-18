@@ -10,19 +10,10 @@ P/L CSV outputs under log. Resampling and optimization settings affect both runt
 solution; inspect the estimation and evaluation intervals before interpreting the
 comparison.
 
-
-
-
-
-
 **Model and publication.**
 Lai, Xing and Chen incorporate uncertainty in estimated moments into predictive portfolio risk
 and develop a nonparametric empirical-Bayes resampling rule. “2010” in the API is historical
 naming; the cited journal article appeared in 2011.
-
-
-
-
 
 **Implementation in this tutorial.**
 The active configuration uses Lai2010NPEBModel, a long-only MV optimizer, Ledoit–Wolf moments,
@@ -37,7 +28,7 @@ the CSV exporters.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

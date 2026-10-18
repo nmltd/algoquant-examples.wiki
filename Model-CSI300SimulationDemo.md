@@ -9,17 +9,8 @@ Configures CSI 300 constituents and local adjusted-price files for a portfolio s
 The constituent CSV and price directory are independent inputs and must cover compatible
 dates. Paths in main are examples to adapt to your own dataset.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Reuses rolling portfolio optimization with configured CSI 300 constituents and adjusted
@@ -33,7 +24,7 @@ underlying optimization theory.
 | --- | --- |
 | Status | timeout |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | -15 |

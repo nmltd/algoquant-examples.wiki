@@ -6,25 +6,13 @@
 
 Compares the different asset allocation algorithms.
 
-
-
-
 **Using this example.**
 Loads the local crypto-markets CSV ZIP through JesseventCoinDataUtils and compares
 allocation algorithms. The dataset path is test-data/coin/crypto-markets.csv.zip; its
 historical coverage and constituent selection constrain the comparison.
 
-
-
-
-
-
 **Model and publication.**
 Related theory and the scope of this example are distinguished below.
-
-
-
-
 
 **Implementation in this tutorial.**
 Reuses asset-allocation algorithms on a historical crypto dataset; a crypto universe and
@@ -38,7 +26,7 @@ comparisons.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

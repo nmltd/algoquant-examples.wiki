@@ -7,28 +7,17 @@
 Demonstrates how to use `Elliott2005Strategy` and customize the
 strategy.
 
-
-
 **Using this example.**
 Shows the explicit builder route: load two stock caches, choose a mean-reversion
 customization, construct Elliott2005Strategy and register report measures. The coefficient
 vector defines the spread and the calibration window counts observations. Yahoo data and a
 desktop plotter are required.
 
-
-
-
-
-
 **Model and publication.**
 The publication describes a latent mean-reverting Gaussian Markov spread observed with noise,
 allowing state estimation and comparison with the observed spread. Full-text access was
 unavailable in this audit; this explanation uses the publication abstract and the
 implementation, not a line-by-line paper verification.
-
-
-
-
 
 **Implementation in this tutorial.**
 The active customization uses fixed coefficients (1,-1), a long-term-mean reference and
@@ -43,7 +32,7 @@ reproduces the paper’s estimator.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

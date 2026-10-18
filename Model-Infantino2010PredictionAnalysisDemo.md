@@ -7,26 +7,15 @@
 Analyzes the correlation between predicted returns and realized returns to
 check if the prediction algorithm has any prediction power.
 
-
-
 **Using this example.**
 Compares predicted and realized returns for the Infantino model and writes correlation
 analysis to log/pca-corr.csv.zip. This is forecast analysis rather than a funded portfolio
 simulation; a prediction correlation is not an account return.
 
-
-
-
-
-
 **Model and publication.**
 PCA supplies a low-dimensional systematic-return representation for an accumulated-return
 regression. This example studies the forecasts on daily data, unlike the thesis’s intraday
 experiment.
-
-
-
-
 
 **Implementation in this tutorial.**
 DynamicInfantino2010PCA receives T=500, k=2 and H=120 by default; N follows setupStocks().
@@ -41,7 +30,7 @@ does not establish tradable performance.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

@@ -10,25 +10,13 @@ SimTemplateUtils builds and runs the simulator from those specifications.
 The data override keeps this example offline by default despite its Yahoo template.
 Pass `--live` to request Yahoo data. Results are printed to the console.
 
-
-
-
 **Using this example.**
 Use this after SMA2Demo010 to see the same setup expressed through template overrides.
 SimTemplateUtils.run creates the simulation from the specification. The built-in SMA2
 remains fixed-unit sized even when the template supplies a large initial cash balance.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 The signal compares a fast and a slow arithmetic mean of prices. A fast mean above or below
@@ -42,7 +30,7 @@ trailing windows; that procedure is separate from the crossover formula.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | synthetic --quick |
 | Exit code | 0 |

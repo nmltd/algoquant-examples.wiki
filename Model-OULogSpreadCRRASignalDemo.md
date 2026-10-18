@@ -7,29 +7,17 @@
 This demonstrates the P&L when applying the optimal mean reversion trading
 strategy to an OU asset.
 
-
-
-
 **Using this example.**
 Illustrates the OU log-spread trading signal and its P/L calculation using the parameters in
 main. Follow the modeled spread and risk-aversion inputs separately from any market-data
 assumptions; the theoretical model does not establish that a real pair follows an OU
 process.
 
-
-
-
-
-
 **Model and publication.**
 The cited working paper studies finite-horizon allocation to a mean-reverting arbitrage
 opportunity under investor preferences. Its public abstract was verified, but full text was
 unavailable; the exact allocation implementation must be read in the library rather than
 assumed from this citation.
-
-
-
-
 
 **Implementation in this tutorial.**
 The demo generates an OU path, fits it with OUFittingMLE and calls
@@ -45,7 +33,7 @@ provenance of the Jurek-named class.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |

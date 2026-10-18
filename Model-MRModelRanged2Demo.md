@@ -9,17 +9,8 @@ Builds an AUD/USD and NZD/USD pair basket with coefficient -1.5 and MRModelRange
 0.0025. It uses local GainCapital tick files, a desktop plotter and trade-based measures.
 The scale and lot inputs are quantities, not percentages of initial capital.
 
-
-
-
-
-
 **Model and publication.**
 No single original research publication is claimed for this library/example policy.
-
-
-
-
 
 **Implementation in this tutorial.**
 Here the pair coefficient is -1.5 and MRModelRanged receives 0.0025; these values specify a
@@ -37,7 +28,7 @@ a property guaranteed by this policy.
 | --- | --- |
 | Status | failed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 1 |

@@ -10,20 +10,11 @@ stock universe is filtered for data availability before simulation. Model fittin
 forecast horizons and retained components have separate roles; parameter-search results are
 in-sample comparisons unless you add a holdout period.
 
-
-
-
-
-
 **Model and publication.**
 The thesis combines PCA dimension reduction with regressions of future accumulated log returns
 on past accumulated principal-component returns; a separate regime decision can change how
 deviations are traded. This is a daily-bar adaptation, not a reproduction of its one-second
 quote experiment.
-
-
-
-
 
 **Implementation in this tutorial.**
 Here T=500 is the rolling log-return sample length, k=2 is the retained dimension, N is the
@@ -41,7 +32,7 @@ interval are not holdout validation.
 | --- | --- |
 | Status | completed |
 | Run | 39114360151 |
-| UTC publication | 2026-10-18 09:17 UTC |
+| UTC publication | 2026-10-18 09:18 UTC |
 | Source commit | 355aa9242fc2a247b256aecc8406cbb409aa5ff3 |
 | Data mode | original main defaults |
 | Exit code | 0 |
