@@ -26,3 +26,8 @@ P&L is the library's raw monetary result, **not a percentage return**. Amounts a
 `Infinity` and `NaN` are preserved from the library output. They are not finite performance scores. In particular, the reported trade-level information ratio is not labeled as an annualized portfolio Sharpe ratio. A successful run checks execution and finite NAV, not statistical validity of every metric.
 
 These pages record one verified run. They do not claim to update automatically after subsequent code or dependency changes.
+
+
+## All model demos
+
+[[Model demo results|Model-demo-results]] — execution records, numerical output, charts and prerequisites for every model demo.
