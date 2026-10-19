@@ -1,5 +1,14 @@
 # AlgoQuant
 
+<!-- RELEASE_332_START -->
+## AlgoQuant 3.3.2
+
+- [[Release-3.3.2]]
+- [[Historical-data-downloaders]]
+- [[Model-CSI300SimulationDemo]]
+- [[Compatibility-3.3.2]]
+<!-- RELEASE_332_END -->
+
 [Home](https://github.com/nmltd/algoquant-examples/wiki/Home)
 
 ## Learn the framework

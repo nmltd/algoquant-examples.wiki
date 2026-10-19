@@ -1,5 +1,18 @@
 # AlgoQuant: tutorials and quantitative strategy research
 
+<!-- RELEASE_332_START -->
+## Latest release: AlgoQuant 3.3.2
+
+AlgoQuant is a framework for studying, simulating, researching and applying quantitative strategies. Start with the tutorials to learn its APIs; tutorial numerical results are incidental to their teaching purpose.
+
+- [Release and downloads](https://github.com/nmltd/algoquant/releases/tag/v3.3.2); Maven: `tech.nmfin:algoquant-dist:3.3.2`.
+- [Yahoo, Sina and Eastmoney stock/index history and CSV ZIP caching](https://github.com/nmltd/algoquant-examples/wiki/Historical-data-downloaders).
+- [Updated CSI300 data-loading tutorial](https://github.com/nmltd/algoquant-examples/wiki/Model-CSI300SimulationDemo).
+- [Complete compatibility survey and known limitations](https://github.com/nmltd/algoquant-examples/wiki/Compatibility-3.3.2): 84 main sources compile, 31 tests pass; 49 demos completed cleanly, four returned with errors/warnings, one failed, one needed credentials, one aggregate timed out, and the web app passed dedicated checks. Release promotion reused validation without rerunning test suites.
+
+These observations concern execution, not financial validity. CSI300 completed both default baselines but skipped some constituent histories and reported NaN correlation measures. The 990-optimizer grid was not run.
+<!-- RELEASE_332_END -->
+
 **AlgoQuant is a framework and a host/hub for studying, simulating, researching and applying quantitative strategies.** It provides the building blocks for data handling, strategy logic, orders, execution, portfolio construction and performance analysis. You can bring your own quantitative models, adapt the supplied implementations and compare alternatives within the same framework.
 
 ## 1. Tutorials — learn how to use AlgoQuant
