@@ -1,5 +1,16 @@
 # AlgoQuant: tutorials and quantitative strategy research
 
+<!-- ALGOQUANT_APPS_START -->
+## Try the AlgoQuant web apps
+
+[**Open the AlgoQuant apps directory**](https://tools.nmfin.tech/) to explore interactive applications built with the framework, directly in your browser.
+
+- [**SMA2 Strategy Lab**](https://tools.nmfin.tech/sma2/): configure a moving-average crossover backtest and compare its portfolio history and performance measures with buy-and-hold and the S&P 500.
+- [**Performance Analyzer**](https://tools.nmfin.tech/performance/): import daily NAV or price data from a public Google Sheet or CSV, compare accounts and benchmarks, and export reports.
+
+These applications illustrate how AlgoQuant supports strategy research, simulation and performance analysis. Their outputs depend on the chosen data and assumptions and do not establish future investment performance.
+<!-- ALGOQUANT_APPS_END -->
+
 <!-- RELEASE_332_START -->
 ## Latest release: AlgoQuant 3.3.2
 
